@@ -76,7 +76,7 @@
     "study_run_log_sha256": "be9009549e7b306b1ee60e73953621c4fe5047d6ef729a8dfa731c1f541f123d"
   },
   "id": "20",
-  "name": "gnn-deferred-20-participatory-budgeting",
+  "name": "gnn-domain-participatory-budgeting",
   "promotion_gate": {
     "broader_empirical_or_population_claims": "deferred",
     "local_checkable_complete_ballot_allocations": true,

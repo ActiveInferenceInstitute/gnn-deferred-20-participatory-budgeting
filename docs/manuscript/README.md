@@ -1,6 +1,6 @@
 # Rendering the manuscript
 
-[Read the paper](../../paper/gnn-deferred-20-participatory-budgeting.pdf) · [Project](../../README.md)
+[Read the paper](../../paper/gnn-domain-participatory-budgeting.pdf) · [Project](../../README.md)
 
 **Participatory budgeting: whose priorities remain uncertain after the vote?**
 
@@ -28,4 +28,4 @@ sh run.sh paper
 
 The wrapper verifies the tree, registers the project, checks committed evidence, regenerates
 figures and data bindings, renders PDF and HTML, validates outputs and writes the portable offline
-edition. Inspect `output/pdf/gnn-deferred-20-participatory-budgeting_combined.pdf`, `output/offline.html` and `output/reports/`.
+edition. Inspect `output/pdf/gnn-domain-participatory-budgeting_combined.pdf`, `output/offline.html` and `output/reports/`.

@@ -1,5 +1,5 @@
 [project]
-name = "gnn-deferred-20-participatory-budgeting"
+name = "gnn-domain-participatory-budgeting"
 description = "Participatory budgeting: sealed-ballot elicitation with uncertainty-directed queries on Pabulib Toulouse 2022 ballots"
 version = "2026.12.23"
 requires-python = ">=3.14"
