@@ -1,0 +1,434 @@
+{
+  "allocation_checks": {
+    "all_checkable": true,
+    "all_within_budget": true,
+    "file": "evidence/allocation-checks.json",
+    "instances": 20
+  },
+  "code_files_sha256": {
+    "pb_study/__init__.py": "7e4366e4b0de532231276ab5d917177fe8ac3457174e458510937b9bae9b89a8",
+    "pb_study/allocation.py": "34f7a301297c3834d43040699dfc011d255f620aa99bbeca9cad57221b7014b8",
+    "pb_study/evaluator.py": "fe4c2645b228e27ee527ced8310a88fda9c8089226efc853b395c39cfa581a31",
+    "pb_study/masking.py": "2c7e46c9af47fabf9beffb76d08932a23d5a7b69491bff3f089a846fb0df3f2b",
+    "pb_study/model.py": "003eb19bd924b7b400d3550a797531367a153a62cc95aabd1ea12d4c8314c65e",
+    "pb_study/pb_format.py": "f91b68e389d488fcd9f561d7f019e5d38ec698013ba68c0e5efe2da881d4309f",
+    "pb_study/policy.py": "cb9dcdad3d611dafc2699e783ed1d2f601381a98d2bf7923e33f731974e276ac",
+    "pb_study/study.py": "46f36a8cfb5956513651be08b7a8cd78fc56ca88d08954c822e4cb28d00034b0",
+    "run.sh": "4d20c814bd775b247e04537446b6cdf463e5a1f343f8c906d9684b1c33c3e83e",
+    "tests/test_allocation.py": "df7ca6e46ec9730abadfbf3dbe66416d15e5b431fbd07558fe6b994e1873c9f0",
+    "tests/test_model.py": "5048a33de201eaa315bc1d0d5728dab39e7b82682dc381e9939c02f6fe2cdbba",
+    "tests/test_pb_format.py": "57a90cac84e62e6700b5de8eaa4b36e643a51836ae804db6bd4a35678b47cbb3",
+    "tests/test_sealing.py": "9099967904f69e111e13734e0971253e87c6eb7a3cd931ee8af45e3d6f2abd5d",
+    "tests/test_study.py": "eb55c478f1dc7c9d9bd224889252ce941e70a10e664e655d7c3c710f66c6b590",
+    "tools/make_receipt.py": "bc001312f1c5d3dbae3e8da5ac9ef2e88ef5f3bd60ec7069158232452d2f0caa"
+  },
+  "data": {
+    "ballots": 7014,
+    "instances": 20,
+    "projects": 199,
+    "raw_files": {
+      "France_Toulouse_2022_10_-_Jolimont_Soupetard_Roseraie_Gloire_Gramont_Amouroux.pb": "152c7cf36f96d96bbf36dffb486a788d5a45ce59ce3b673d5edbf9643f75eaab",
+      "France_Toulouse_2022_11_-_Bonhoure_Guilhemery_Chateau_de_lHers_Limayrac_Cote_Pavee.pb": "2d41da85b25386edc6da5759ddbb7297933608a20d068e3fbe4e86dff3d2259e",
+      "France_Toulouse_2022_12_-_Pont_des_Demoiselles_Ormeau_Montaudran_La_Terrasse_Malepere.pb": "fb9a6787d1b6b442a3bffc7d0d779bfd26e6cd85bed74eaecf8ec84932c7caf5",
+      "France_Toulouse_2022_13_-_Rangueil_Sauzelong_Jules-Julien_Pech-David_Pouvourville.pb": "e8cabbae1f0673721ba8753d6940bad2e55bba63da169a4c1b43d391478ae84f",
+      "France_Toulouse_2022_14_-_Saint-Simon_Lafourguette_Oncopole-Campus_Sante_du_Futur.pb": "6aff8a223e55a1b029c5e58cdf06f3ff1f30761cb63bd0c3bb7f65e8d0715e13",
+      "France_Toulouse_2022_15_-_Croix_de_Pierre_Route_dEspagne.pb": "e5f1d442a23e40271daa4cccf79a8d979d21ece48b27bc8979ccdd6eb2e09e99",
+      "France_Toulouse_2022_16_-_Fontaine-Lestang_Arenes_Bagatelle_Papus_Tabar_Bordelongue_Mermoz_La_Faourette.pb": "3510177163f218cb9765dace2f4d378dab9d77cbea8c20b51c86378ea22a2f04",
+      "France_Toulouse_2022_17_-_Mirail-Universite_Reynerie_Bellefontaine.pb": "2f022bdf7eabd7b97d05f9c7e78675bcac74719f8a947814276ee03f9984934f",
+      "France_Toulouse_2022_18_-_Lardenne_Pradettes_Basso-Cambo.pb": "a9f9b9e42ba68dcb5ce903cea1e26b3762fa4b34cad2432c60dbb219592355ce",
+      "France_Toulouse_2022_19_-_Casselardit_Fontaine-Bayonne_Cartoucherie.pb": "2491dea79446e9520daa4ed3cc5fcb8fbe6c62d533c7b5758f2a286c8395c78f",
+      "France_Toulouse_2022_1_-_Capitole_Arnaud_Bernard_Carmes.pb": "fd92d91c46045f0dfd5ca7c7e3bc39b90e3fc29f3c352048e02c53be5d383af8",
+      "France_Toulouse_2022_20_-_Arenes_Romaines_Ancely_Saint-Martin_du_Touch_Purpan.pb": "e8557c77cdd97cfdc793a32b76b28dd4bfce8ef4fafa6efeb351829e74b302d0",
+      "France_Toulouse_2022_2_-_Amidonniers_Compans-Caffarelli_Brouardel.pb": "f65ae6790467cbc2bfc174b0047e024c4f7a8a87d4d1a80e79868fe17a8351e3",
+      "France_Toulouse_2022_3_-_Les_Chalets_Bayard_Belfort_Saint_Aubin_Dupuy.pb": "fae347e5724db71b4fad9df2f67ced9082d55e663913e0921ef38b570decf3f4",
+      "France_Toulouse_2022_4_-_Lapujade_Bonnefoy_Periole_Marengo_La_Colonne.pb": "6cf62316a373c0d5dd6123e95250b386dfd9c33652c36aa6b941816de9180545",
+      "France_Toulouse_2022_5_-_Saint-Michel_Saint-Agne_Empalot_Le_Busca_Ile_du_Ramier_Monplaisir.pb": "0e01b60a643f4d405f62acffc57afed9f8179a04f19d58d222727ba984c2dd1c",
+      "France_Toulouse_2022_6_-_Saint-Cyprien.pb": "f863ff47813bf6642e7237817b4b3a6efcc0581de23986789dcf1dd92639de7c",
+      "France_Toulouse_2022_7_-_Sept_Deniers_Ginestous-Sesquieres_Lalande.pb": "ec8f165e32afd75cd81f9b98a83e82612380bd1cc1182d21d685e18e100b774d",
+      "France_Toulouse_2022_8_-_Minimes_Barriere_de_Paris_Ponts-Jumeaux_La_Vache_Raisins_Fondeyre.pb": "3cc9d3977ac878785ac3db94858fb80662fc822491c87838b69f4cd9d13a4167",
+      "France_Toulouse_2022_9_-_Trois_Cocus_Borderouge_Croix-Daurade_Paleficat_Grand_Selve.pb": "8af4f6e89061612ba96d28396009aa86923269b34ee664481f6d32ca48a56955"
+    },
+    "source_manifest": "data/source.json",
+    "source_manifest_sha256": "5ff1024c4152863be268046a6c2f4dd5c06af8279882b952c82d424a4dde68be"
+  },
+  "deferred_rank": 20,
+  "evidence": {
+    "files_sha256": {
+      "allocation-checks.json": "d0213af85d5606cd724cce152dc413ffb7350462a07549a64af186b2f9849d31",
+      "analysis.json": "8ff94e8145aa9cba70605a6a0b91a463214cce7589919112f7fafd489d1fb03d",
+      "district-summary.csv": "7a682e61612f5f8db8855f115a2e80e1bfbbf9a8a1be0b0a1b23001a77998d23",
+      "protocol.json": "c2bd0130184d2b6e27cf6ae75d4ab5153b309a9e7039f2bc056b1569abb30d01",
+      "report.md": "4f4c5b5957bd2f0cb27e6674b5b6878c169698e77cecaa9353933bbaf5531d53",
+      "sample-traces.json": "278f4a538265c4394d47b353bf3a738906f38ec2bf38ea155cd50f89054f97fb",
+      "world-results.json": "b2c7522c8ec35eea006c40cf51142ac1b201c92318072faa0f8a9adfc4f28657"
+    },
+    "manifest": "evidence/manifest.json",
+    "manifest_sha256": "19501fae6aed9990d12d74e130ac9045c225df4e84e3801ddad671f9b660ca04",
+    "replay": {
+      "command": "PYTHON=python3.13 sh run.sh verify",
+      "evidence_files_checked": 7,
+      "log": "verification/replay.log",
+      "log_sha256": "549fccbb12fa1821a4c9adee224aa4fbdd2f802434427819020cf5b420629719",
+      "ok": true,
+      "replayed_files": 7
+    },
+    "study_run_log": "verification/study.log",
+    "study_run_log_sha256": "be9009549e7b306b1ee60e73953621c4fe5047d6ef729a8dfa731c1f541f123d"
+  },
+  "id": "20",
+  "name": "gnn-deferred-20-participatory-budgeting",
+  "promotion_gate": {
+    "broader_empirical_or_population_claims": "deferred",
+    "local_checkable_complete_ballot_allocations": true,
+    "local_sealed_evaluator_preserved": true,
+    "local_synthetic_gate_satisfied": true,
+    "original_deferred_entry_modified": false
+  },
+  "python": "3.13.18",
+  "release": {
+    "merged": false,
+    "public_release": false,
+    "remote_actions": "none",
+    "state": "local exploratory candidate, unreleased",
+    "uploaded": false
+  },
+  "results": {
+    "primary-mask0.70-budget200": {
+      "mask_rate": 0.7,
+      "metrics": {
+        "exact_match": {
+          "ci95_high": 0.143415979,
+          "ci95_low": -0.005915979,
+          "difference_uncertainty_minus_uniform": 0.06875,
+          "districts_negative": 3,
+          "districts_positive": 8,
+          "districts_tied": 9,
+          "uncertainty_mean": 0.76875,
+          "uniform_mean": 0.7
+        },
+        "jaccard": {
+          "ci95_high": 0.060937078,
+          "ci95_low": -0.00752934,
+          "difference_uncertainty_minus_uniform": 0.026703869,
+          "districts_negative": 3,
+          "districts_positive": 8,
+          "districts_tied": 9,
+          "uncertainty_mean": 0.898263889,
+          "uniform_mean": 0.87156002
+        },
+        "query_yes_rate": {
+          "ci95_high": 0.11947791,
+          "ci95_low": 0.02302209,
+          "difference_uncertainty_minus_uniform": 0.07125,
+          "districts_negative": 5,
+          "districts_positive": 15,
+          "districts_tied": 0,
+          "uncertainty_mean": 0.24090625,
+          "uniform_mean": 0.16965625
+        },
+        "rare_group_coverage_gap": {
+          "ci95_high": 0.020953623,
+          "ci95_low": -0.022256013,
+          "difference_uncertainty_minus_uniform": -0.000651195,
+          "districts_negative": 4,
+          "districts_positive": 5,
+          "districts_tied": 11,
+          "uncertainty_mean": -0.027522225,
+          "uniform_mean": -0.02687103
+        },
+        "rare_query_lift": {
+          "ci95_high": 0.084889726,
+          "ci95_low": -0.073712837,
+          "difference_uncertainty_minus_uniform": 0.005588444,
+          "districts_negative": 8,
+          "districts_positive": 12,
+          "districts_tied": 0,
+          "uncertainty_mean": 0.995626434,
+          "uniform_mean": 0.990037989
+        },
+        "small_group_coverage_gap": {
+          "ci95_high": 0.00828635,
+          "ci95_low": -0.011120527,
+          "difference_uncertainty_minus_uniform": -0.001417089,
+          "districts_negative": 6,
+          "districts_positive": 5,
+          "districts_tied": 9,
+          "uncertainty_mean": -0.012347695,
+          "uniform_mean": -0.010930606
+        },
+        "small_query_lift": {
+          "ci95_high": 0.041256026,
+          "ci95_low": -0.046428378,
+          "difference_uncertainty_minus_uniform": -0.002586176,
+          "districts_negative": 11,
+          "districts_positive": 9,
+          "districts_tied": 0,
+          "uncertainty_mean": 0.987690147,
+          "uniform_mean": 0.990276323
+        }
+      },
+      "query_budget": 200,
+      "replicates": 8,
+      "role": "primary",
+      "worlds_per_policy": 160
+    },
+    "sensitivity-mask0.50-budget200": {
+      "mask_rate": 0.5,
+      "metrics": {
+        "exact_match": {
+          "ci95_high": 0.122025897,
+          "ci95_low": -0.022025897,
+          "difference_uncertainty_minus_uniform": 0.05,
+          "districts_negative": 1,
+          "districts_positive": 4,
+          "districts_tied": 15,
+          "uncertainty_mean": 0.8625,
+          "uniform_mean": 0.8125
+        },
+        "jaccard": {
+          "ci95_high": 0.051835295,
+          "ci95_low": -0.007876962,
+          "difference_uncertainty_minus_uniform": 0.021979167,
+          "districts_negative": 1,
+          "districts_positive": 4,
+          "districts_tied": 15,
+          "uncertainty_mean": 0.938740079,
+          "uniform_mean": 0.916760913
+        },
+        "query_yes_rate": {
+          "ci95_high": 0.118202852,
+          "ci95_low": 0.004422148,
+          "difference_uncertainty_minus_uniform": 0.0613125,
+          "districts_negative": 7,
+          "districts_positive": 13,
+          "districts_tied": 0,
+          "uncertainty_mean": 0.232,
+          "uniform_mean": 0.1706875
+        },
+        "rare_group_coverage_gap": {
+          "ci95_high": 0.029199405,
+          "ci95_low": -0.003775311,
+          "difference_uncertainty_minus_uniform": 0.012712047,
+          "districts_negative": 1,
+          "districts_positive": 4,
+          "districts_tied": 15,
+          "uncertainty_mean": -0.026983518,
+          "uniform_mean": -0.039695565
+        },
+        "rare_query_lift": {
+          "ci95_high": 0.134347868,
+          "ci95_low": -0.020537977,
+          "difference_uncertainty_minus_uniform": 0.056904945,
+          "districts_negative": 10,
+          "districts_positive": 10,
+          "districts_tied": 0,
+          "uncertainty_mean": 0.986838167,
+          "uniform_mean": 0.929933222
+        },
+        "small_group_coverage_gap": {
+          "ci95_high": 0.006232627,
+          "ci95_low": -0.009590184,
+          "difference_uncertainty_minus_uniform": -0.001678779,
+          "districts_negative": 5,
+          "districts_positive": 1,
+          "districts_tied": 14,
+          "uncertainty_mean": -0.015752814,
+          "uniform_mean": -0.014074036
+        },
+        "small_query_lift": {
+          "ci95_high": 0.081168839,
+          "ci95_low": -0.018270432,
+          "difference_uncertainty_minus_uniform": 0.031449203,
+          "districts_negative": 10,
+          "districts_positive": 10,
+          "districts_tied": 0,
+          "uncertainty_mean": 0.997059206,
+          "uniform_mean": 0.965610003
+        }
+      },
+      "query_budget": 200,
+      "replicates": 4,
+      "role": "sensitivity",
+      "worlds_per_policy": 80
+    },
+    "sensitivity-mask0.70-budget100": {
+      "mask_rate": 0.7,
+      "metrics": {
+        "exact_match": {
+          "ci95_high": 0.033603451,
+          "ci95_low": -0.058603451,
+          "difference_uncertainty_minus_uniform": -0.0125,
+          "districts_negative": 2,
+          "districts_positive": 1,
+          "districts_tied": 17,
+          "uncertainty_mean": 0.7,
+          "uniform_mean": 0.7125
+        },
+        "jaccard": {
+          "ci95_high": 0.01747602,
+          "ci95_low": -0.019559353,
+          "difference_uncertainty_minus_uniform": -0.001041667,
+          "districts_negative": 2,
+          "districts_positive": 3,
+          "districts_tied": 15,
+          "uncertainty_mean": 0.876393849,
+          "uniform_mean": 0.877435516
+        },
+        "query_yes_rate": {
+          "ci95_high": 0.141483095,
+          "ci95_low": 0.034016905,
+          "difference_uncertainty_minus_uniform": 0.08775,
+          "districts_negative": 4,
+          "districts_positive": 15,
+          "districts_tied": 1,
+          "uncertainty_mean": 0.24625,
+          "uniform_mean": 0.1585
+        },
+        "rare_group_coverage_gap": {
+          "ci95_high": 0.010764735,
+          "ci95_low": -0.014844596,
+          "difference_uncertainty_minus_uniform": -0.002039931,
+          "districts_negative": 1,
+          "districts_positive": 2,
+          "districts_tied": 17,
+          "uncertainty_mean": -0.038194455,
+          "uniform_mean": -0.036154524
+        },
+        "rare_query_lift": {
+          "ci95_high": 0.257997991,
+          "ci95_low": -0.091402623,
+          "difference_uncertainty_minus_uniform": 0.083297684,
+          "districts_negative": 9,
+          "districts_positive": 11,
+          "districts_tied": 0,
+          "uncertainty_mean": 0.99985251,
+          "uniform_mean": 0.916554826
+        },
+        "small_group_coverage_gap": {
+          "ci95_high": 0.002770888,
+          "ci95_low": -0.003142481,
+          "difference_uncertainty_minus_uniform": -0.000185797,
+          "districts_negative": 2,
+          "districts_positive": 3,
+          "districts_tied": 15,
+          "uncertainty_mean": -0.016221473,
+          "uniform_mean": -0.016035677
+        },
+        "small_query_lift": {
+          "ci95_high": 0.041326249,
+          "ci95_low": -0.082547271,
+          "difference_uncertainty_minus_uniform": -0.020610511,
+          "districts_negative": 10,
+          "districts_positive": 10,
+          "districts_tied": 0,
+          "uncertainty_mean": 0.969492738,
+          "uniform_mean": 0.990103249
+        }
+      },
+      "query_budget": 100,
+      "replicates": 4,
+      "role": "sensitivity",
+      "worlds_per_policy": 80
+    },
+    "sensitivity-mask0.85-budget200": {
+      "mask_rate": 0.85,
+      "metrics": {
+        "exact_match": {
+          "ci95_high": 0.111210243,
+          "ci95_low": -0.011210243,
+          "difference_uncertainty_minus_uniform": 0.05,
+          "districts_negative": 1,
+          "districts_positive": 5,
+          "districts_tied": 14,
+          "uncertainty_mean": 0.7,
+          "uniform_mean": 0.65
+        },
+        "jaccard": {
+          "ci95_high": 0.047296458,
+          "ci95_low": -0.010540505,
+          "difference_uncertainty_minus_uniform": 0.018377976,
+          "districts_negative": 2,
+          "districts_positive": 4,
+          "districts_tied": 14,
+          "uncertainty_mean": 0.86719246,
+          "uniform_mean": 0.848814484
+        },
+        "query_yes_rate": {
+          "ci95_high": 0.136598969,
+          "ci95_low": 0.059151031,
+          "difference_uncertainty_minus_uniform": 0.097875,
+          "districts_negative": 1,
+          "districts_positive": 19,
+          "districts_tied": 0,
+          "uncertainty_mean": 0.265625,
+          "uniform_mean": 0.16775
+        },
+        "rare_group_coverage_gap": {
+          "ci95_high": 0.043483717,
+          "ci95_low": -0.002766651,
+          "difference_uncertainty_minus_uniform": 0.020358533,
+          "districts_negative": 1,
+          "districts_positive": 5,
+          "districts_tied": 14,
+          "uncertainty_mean": -0.023082006,
+          "uniform_mean": -0.043440539
+        },
+        "rare_query_lift": {
+          "ci95_high": 0.132632987,
+          "ci95_low": -0.076461352,
+          "difference_uncertainty_minus_uniform": 0.028085818,
+          "districts_negative": 8,
+          "districts_positive": 12,
+          "districts_tied": 0,
+          "uncertainty_mean": 0.981391201,
+          "uniform_mean": 0.953305383
+        },
+        "small_group_coverage_gap": {
+          "ci95_high": 0.019418677,
+          "ci95_low": -0.004983032,
+          "difference_uncertainty_minus_uniform": 0.007217823,
+          "districts_negative": 2,
+          "districts_positive": 4,
+          "districts_tied": 14,
+          "uncertainty_mean": 0.00259449,
+          "uniform_mean": -0.004623332
+        },
+        "small_query_lift": {
+          "ci95_high": 0.117532603,
+          "ci95_low": 0.022051656,
+          "difference_uncertainty_minus_uniform": 0.069792129,
+          "districts_negative": 5,
+          "districts_positive": 15,
+          "districts_tied": 0,
+          "uncertainty_mean": 1.046618976,
+          "uniform_mean": 0.976826846
+        }
+      },
+      "query_budget": 200,
+      "replicates": 4,
+      "role": "sensitivity",
+      "worlds_per_policy": 80
+    }
+  },
+  "schema": "gnn-deferred-study-verification/v1",
+  "stage": "exploratory-local-pilot",
+  "test_runs": {
+    "Python 3.13.18": {
+      "command": "PYTHON=python3.13 sh run.sh check",
+      "log": "verification/check.log",
+      "log_sha256": "936d7346464c8a96281fbac52b22999a5e97e75cd45bed1be53c403e3a923125",
+      "skipped": 0,
+      "status": "pass",
+      "test_index": "verification/test-index.csv",
+      "test_index_sha256": "f6d8573c9f524279878dd2d4a17376297c0622fb374540fbe27bb578127fb659",
+      "tests": 36
+    }
+  },
+  "verification_logs_sha256": {
+    "verification/check.log": "936d7346464c8a96281fbac52b22999a5e97e75cd45bed1be53c403e3a923125",
+    "verification/replay.log": "549fccbb12fa1821a4c9adee224aa4fbdd2f802434427819020cf5b420629719",
+    "verification/study.log": "be9009549e7b306b1ee60e73953621c4fe5047d6ef729a8dfa731c1f541f123d",
+    "verification/test-index.csv": "f6d8573c9f524279878dd2d4a17376297c0622fb374540fbe27bb578127fb659"
+  },
+  "verified_utc": "2026-12-22T23:35:26+00:00"
+}

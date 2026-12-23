@@ -1,0 +1,18 @@
+[project]
+name = "gnn-deferred-20-participatory-budgeting"
+description = "Participatory budgeting: sealed-ballot elicitation with uncertainty-directed queries on Pabulib Toulouse 2022 ballots"
+version = "2026.12.23"
+requires-python = ">=3.14"
+dependencies = []
+license = "Apache-2.0"
+readme = "README.md"
+
+[tool.uv]
+package = false
+
+[tool.ruff]
+target-version = "py314"
+line-length = 100
+
+[tool.ruff.lint]
+extend-select = ["B", "I"]

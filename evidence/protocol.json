@@ -1,0 +1,293 @@
+{
+  "allocation_rule": {
+    "funding": "fund if project cost <= remaining budget; otherwise skip and keep scanning",
+    "name": "greedy-approval",
+    "ranking": "approval total descending; project_id ascending tie-break",
+    "source_rule_label": "greedy"
+  },
+  "data": {
+    "instances": [
+      {
+        "budget": 400000.0,
+        "bytes": 12111,
+        "district": 1,
+        "file": "France_Toulouse_2022_1_-_Capitole_Arnaud_Bernard_Carmes.pb",
+        "projects": 10,
+        "rule": "greedy",
+        "sha256": "fd92d91c46045f0dfd5ca7c7e3bc39b90e3fc29f3c352048e02c53be5d383af8",
+        "vote_type": "approval",
+        "voters": 972
+      },
+      {
+        "budget": 400000.0,
+        "bytes": 6601,
+        "district": 2,
+        "file": "France_Toulouse_2022_2_-_Amidonniers_Compans-Caffarelli_Brouardel.pb",
+        "projects": 10,
+        "rule": "greedy",
+        "sha256": "f65ae6790467cbc2bfc174b0047e024c4f7a8a87d4d1a80e79868fe17a8351e3",
+        "vote_type": "approval",
+        "voters": 404
+      },
+      {
+        "budget": 400000.0,
+        "bytes": 5862,
+        "district": 3,
+        "file": "France_Toulouse_2022_3_-_Les_Chalets_Bayard_Belfort_Saint_Aubin_Dupuy.pb",
+        "projects": 10,
+        "rule": "greedy",
+        "sha256": "fae347e5724db71b4fad9df2f67ced9082d55e663913e0921ef38b570decf3f4",
+        "vote_type": "approval",
+        "voters": 330
+      },
+      {
+        "budget": 400000.0,
+        "bytes": 5437,
+        "district": 4,
+        "file": "France_Toulouse_2022_4_-_Lapujade_Bonnefoy_Periole_Marengo_La_Colonne.pb",
+        "projects": 10,
+        "rule": "greedy",
+        "sha256": "6cf62316a373c0d5dd6123e95250b386dfd9c33652c36aa6b941816de9180545",
+        "vote_type": "approval",
+        "voters": 253
+      },
+      {
+        "budget": 400000.0,
+        "bytes": 8436,
+        "district": 5,
+        "file": "France_Toulouse_2022_5_-_Saint-Michel_Saint-Agne_Empalot_Le_Busca_Ile_du_Ramier_Monplaisir.pb",
+        "projects": 10,
+        "rule": "greedy",
+        "sha256": "0e01b60a643f4d405f62acffc57afed9f8179a04f19d58d222727ba984c2dd1c",
+        "vote_type": "approval",
+        "voters": 423
+      },
+      {
+        "budget": 400000.0,
+        "bytes": 7289,
+        "district": 6,
+        "file": "France_Toulouse_2022_6_-_Saint-Cyprien.pb",
+        "projects": 10,
+        "rule": "greedy",
+        "sha256": "f863ff47813bf6642e7237817b4b3a6efcc0581de23986789dcf1dd92639de7c",
+        "vote_type": "approval",
+        "voters": 436
+      },
+      {
+        "budget": 400000.0,
+        "bytes": 4096,
+        "district": 7,
+        "file": "France_Toulouse_2022_7_-_Sept_Deniers_Ginestous-Sesquieres_Lalande.pb",
+        "projects": 10,
+        "rule": "greedy",
+        "sha256": "ec8f165e32afd75cd81f9b98a83e82612380bd1cc1182d21d685e18e100b774d",
+        "vote_type": "approval",
+        "voters": 154
+      },
+      {
+        "budget": 400000.0,
+        "bytes": 8413,
+        "district": 8,
+        "file": "France_Toulouse_2022_8_-_Minimes_Barriere_de_Paris_Ponts-Jumeaux_La_Vache_Raisins_Fondeyre.pb",
+        "projects": 10,
+        "rule": "greedy",
+        "sha256": "3cc9d3977ac878785ac3db94858fb80662fc822491c87838b69f4cd9d13a4167",
+        "vote_type": "approval",
+        "voters": 512
+      },
+      {
+        "budget": 400000.0,
+        "bytes": 4287,
+        "district": 9,
+        "file": "France_Toulouse_2022_9_-_Trois_Cocus_Borderouge_Croix-Daurade_Paleficat_Grand_Selve.pb",
+        "projects": 9,
+        "rule": "greedy",
+        "sha256": "8af4f6e89061612ba96d28396009aa86923269b34ee664481f6d32ca48a56955",
+        "vote_type": "approval",
+        "voters": 185
+      },
+      {
+        "budget": 400000.0,
+        "bytes": 8242,
+        "district": 10,
+        "file": "France_Toulouse_2022_10_-_Jolimont_Soupetard_Roseraie_Gloire_Gramont_Amouroux.pb",
+        "projects": 10,
+        "rule": "greedy",
+        "sha256": "152c7cf36f96d96bbf36dffb486a788d5a45ce59ce3b673d5edbf9643f75eaab",
+        "vote_type": "approval",
+        "voters": 393
+      },
+      {
+        "budget": 400000.0,
+        "bytes": 5981,
+        "district": 11,
+        "file": "France_Toulouse_2022_11_-_Bonhoure_Guilhemery_Chateau_de_lHers_Limayrac_Cote_Pavee.pb",
+        "projects": 10,
+        "rule": "greedy",
+        "sha256": "2d41da85b25386edc6da5759ddbb7297933608a20d068e3fbe4e86dff3d2259e",
+        "vote_type": "approval",
+        "voters": 262
+      },
+      {
+        "budget": 400000.0,
+        "bytes": 12414,
+        "district": 12,
+        "file": "France_Toulouse_2022_12_-_Pont_des_Demoiselles_Ormeau_Montaudran_La_Terrasse_Malepere.pb",
+        "projects": 10,
+        "rule": "greedy",
+        "sha256": "fb9a6787d1b6b442a3bffc7d0d779bfd26e6cd85bed74eaecf8ec84932c7caf5",
+        "vote_type": "approval",
+        "voters": 659
+      },
+      {
+        "budget": 400000.0,
+        "bytes": 6883,
+        "district": 13,
+        "file": "France_Toulouse_2022_13_-_Rangueil_Sauzelong_Jules-Julien_Pech-David_Pouvourville.pb",
+        "projects": 10,
+        "rule": "greedy",
+        "sha256": "e8cabbae1f0673721ba8753d6940bad2e55bba63da169a4c1b43d391478ae84f",
+        "vote_type": "approval",
+        "voters": 304
+      },
+      {
+        "budget": 400000.0,
+        "bytes": 5141,
+        "district": 14,
+        "file": "France_Toulouse_2022_14_-_Saint-Simon_Lafourguette_Oncopole-Campus_Sante_du_Futur.pb",
+        "projects": 10,
+        "rule": "greedy",
+        "sha256": "6aff8a223e55a1b029c5e58cdf06f3ff1f30761cb63bd0c3bb7f65e8d0715e13",
+        "vote_type": "approval",
+        "voters": 191
+      },
+      {
+        "budget": 400000.0,
+        "bytes": 5521,
+        "district": 15,
+        "file": "France_Toulouse_2022_15_-_Croix_de_Pierre_Route_dEspagne.pb",
+        "projects": 10,
+        "rule": "greedy",
+        "sha256": "e5f1d442a23e40271daa4cccf79a8d979d21ece48b27bc8979ccdd6eb2e09e99",
+        "vote_type": "approval",
+        "voters": 274
+      },
+      {
+        "budget": 400000.0,
+        "bytes": 5708,
+        "district": 16,
+        "file": "France_Toulouse_2022_16_-_Fontaine-Lestang_Arenes_Bagatelle_Papus_Tabar_Bordelongue_Mermoz_La_Faourette.pb",
+        "projects": 10,
+        "rule": "greedy",
+        "sha256": "3510177163f218cb9765dace2f4d378dab9d77cbea8c20b51c86378ea22a2f04",
+        "vote_type": "approval",
+        "voters": 234
+      },
+      {
+        "budget": 400000.0,
+        "bytes": 3028,
+        "district": 17,
+        "file": "France_Toulouse_2022_17_-_Mirail-Universite_Reynerie_Bellefontaine.pb",
+        "projects": 10,
+        "rule": "greedy",
+        "sha256": "2f022bdf7eabd7b97d05f9c7e78675bcac74719f8a947814276ee03f9984934f",
+        "vote_type": "approval",
+        "voters": 93
+      },
+      {
+        "budget": 400000.0,
+        "bytes": 7244,
+        "district": 18,
+        "file": "France_Toulouse_2022_18_-_Lardenne_Pradettes_Basso-Cambo.pb",
+        "projects": 10,
+        "rule": "greedy",
+        "sha256": "a9f9b9e42ba68dcb5ce903cea1e26b3762fa4b34cad2432c60dbb219592355ce",
+        "vote_type": "approval",
+        "voters": 357
+      },
+      {
+        "budget": 400000.0,
+        "bytes": 5828,
+        "district": 19,
+        "file": "France_Toulouse_2022_19_-_Casselardit_Fontaine-Bayonne_Cartoucherie.pb",
+        "projects": 10,
+        "rule": "greedy",
+        "sha256": "2491dea79446e9520daa4ed3cc5fcb8fbe6c62d533c7b5758f2a286c8395c78f",
+        "vote_type": "approval",
+        "voters": 292
+      },
+      {
+        "budget": 400000.0,
+        "bytes": 6073,
+        "district": 20,
+        "file": "France_Toulouse_2022_20_-_Arenes_Romaines_Ancely_Saint-Martin_du_Touch_Purpan.pb",
+        "projects": 10,
+        "rule": "greedy",
+        "sha256": "e8557c77cdd97cfdc793a32b76b28dd4bfce8ef4fafa6efeb351829e74b302d0",
+        "vote_type": "approval",
+        "voters": 286
+      }
+    ],
+    "retrieval_note": "2026-12-22T22:35:09+00:00",
+    "source": "Pabulib, Toulouse 2022 municipal participatory-budgeting ballot sets",
+    "source_manifest_sha256": "5ff1024c4152863be268046a6c2f4dd5c06af8279882b952c82d424a4dde68be"
+  },
+  "data_limitations": "No voter demographics, sampling frame for nonparticipants or real query costs; Toulouse 2022 is one city/year.",
+  "date": "2026-12-22",
+  "estimator": {
+    "allocation_posterior": "draw complete compatible observed patterns for every hidden voter; recompute greedy allocation",
+    "compatibility": "observed ballots matching every revealed cell; if none, maximum-matching fallback",
+    "model": "bundle-aware empirical Bayes over observed complete ballot patterns",
+    "smoothing": "Laplace (+1/+2) per project conditional on compatible observed ballots"
+  },
+  "evaluator_groups": {
+    "rare_project_supporters": "voters approving at least one rare project",
+    "rare_projects": "lowest quartile of projects by complete approval count, project_id tie-break",
+    "sealed_boundary": "group labels and complete ballots are read only by the evaluator and never passed to policies",
+    "small_preference_groups": "voters whose exact approval-pattern group contains at most 2 voters"
+  },
+  "missingness": "Monte Carlo ballot dropout independent of vote contents; not observed election abstention",
+  "policies": [
+    "uniform",
+    "uncertainty"
+  ],
+  "posterior_draws": 32,
+  "release_boundary": "Local exploratory pilot only. No remote writes, publication, merge or deposit.",
+  "schema": "pb-elicitation-protocol/v1",
+  "seed_rule": "mask_seed=1000000+setting_index*100000+district*1000+replicate; policy_seed=2000000+same offset; paired policies share mask and policy seeds",
+  "settings": [
+    {
+      "label": "primary-mask0.70-budget200",
+      "mask_rate": 0.7,
+      "query_budget": 200,
+      "replicates": 8,
+      "role": "primary",
+      "setting_index": 0
+    },
+    {
+      "label": "sensitivity-mask0.50-budget200",
+      "mask_rate": 0.5,
+      "query_budget": 200,
+      "replicates": 4,
+      "role": "sensitivity",
+      "setting_index": 1
+    },
+    {
+      "label": "sensitivity-mask0.85-budget200",
+      "mask_rate": 0.85,
+      "query_budget": 200,
+      "replicates": 4,
+      "role": "sensitivity",
+      "setting_index": 2
+    },
+    {
+      "label": "sensitivity-mask0.70-budget100",
+      "mask_rate": 0.7,
+      "query_budget": 100,
+      "replicates": 4,
+      "role": "sensitivity",
+      "setting_index": 3
+    }
+  ],
+  "study": "Deferred Study 20: Participatory budgeting and preference discovery"
+}

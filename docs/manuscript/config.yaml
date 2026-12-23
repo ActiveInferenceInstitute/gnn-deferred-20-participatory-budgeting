@@ -1,0 +1,33 @@
+paper:
+  title: "Participatory budgeting: whose priorities remain uncertain after the vote?"
+  cover:
+    image: docs/manuscript/figures/cover.png
+    alt: "Graphical abstract. All 20 Toulouse 2022 Pabulib district ballot sets (7,014 recorded complete ballots, 199 projects) are scored under a fixed greedy-approval allocation rule. With 70% synthetic ballot dropout and 200 queries, uncertainty-directed cell queries raise exact allocation match from 0.700 to 0.769 (difference +0.069, 95% interval [-0.006, +0.143]) and query yes rate from 0.170 to 0.241. Small-group and rare-group coverage gaps remain near zero with intervals spanning zero. Synthetic missingness; one city/year; no population-representation claim."
+  frontmatter:
+  - 00a_plate.md
+  - 00b_plate.md
+  - 00c_plate.md
+  - 00d_plate.md
+authors:
+- name: Daniel Ari Friedman
+  affiliation: Active Inference Institute
+  email: daniel@activeinference.institute
+  orcid: 0000-0001-6232-9096
+publication:
+  release_status: unreleased
+metadata:
+  language: en
+manuscript_dir: docs/manuscript
+rendering:
+  section_breaks: false
+  figure_height_fraction: 0.59
+  front_matter_figure_height_fraction: 0.64
+  cover_height_fraction: 0.51
+  include_date: false
+render:
+  formats:
+    pdf: true
+    html: true
+    slides: false
+    docx: false
+    epub: false
