@@ -25,7 +25,7 @@ Pabulib provides a shared library of real participatory-budgeting ballot sets an
 data-driven analysis [@pabulib; @faliszewski2023pabulib]. We use its Toulouse 2022 districts as a
 fixed substrate and keep the allocation rule and missingness generator transparent so that
 elicitation effects are not confused with rule choice or observed turnout. The study adds a
-sealed-view control and paired district analysis to the program's Deferred Study series.
+sealed-view control and paired district analysis to the program's GNN Research Study series.
 
 The design follows simulation-study and preregistration discipline: fixed rule, predefined
 estimands, paired districts and all sensitivity conditions retained [@morris2019simulation;

@@ -1,6 +1,6 @@
 # Participatory budgeting elicitation pilot
 
-Local exploratory evidence for Deferred Study 20. No remote writes or public release occurred.
+Local exploratory evidence for GNN Research Study 20. No remote writes or public release occurred.
 
 Data: 20 Toulouse 2022 Pabulib district ballot sets; 7014 recorded complete ballots; 199 projects.
 

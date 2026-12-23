@@ -6,7 +6,7 @@ This pilot asks whether directing a fixed number of cell-level ballot queries
 toward allocation-uncertain projects improves agreement with the complete-ballot
 greedy allocation compared with uniform cell queries, and whether either
 elicitation policy underrepresents small preference groups. It is an
-exploratory local comparison for Deferred Study 20, not a preregistered
+exploratory local comparison for GNN Research Study 20, not a preregistered
 confirmatory trial.
 
 Before any query, a policy sees only non-hidden complete ballots, hidden-voter
@@ -77,14 +77,14 @@ replies, source counts and sealed allocation receipts.
 
 ## Promotion gate
 
-The Deferred entry's gate asks to proceed once the complete-ballot rule returns
+The GNN research program entry's gate asks to proceed once the complete-ballot rule returns
 a checkable allocation and masking preserves a sealed evaluator. Locally:
 
 - **Satisfied:** all 20 complete-ballot allocations return budget-checkable
   receipts (`evidence/allocation-checks.json`); masking and public traces
   exclude hidden ballot contents; the sealed-boundary and tamper tests pass;
   evidence replays byte-for-byte under `sh run.sh verify`.
-- **Not satisfied / remains deferred:** generalizing to real partial ballots or
+- **Not satisfied / Remains out of scope:** generalizing to real partial ballots or
   low-turnout elections with observed missingness mechanisms; a sampling frame
   for nonparticipants; policy effects under alternative rules (for example
   equal shares, knapsack or threshold greedy); and external review. No
@@ -117,5 +117,5 @@ a checkable allocation and masking preserves a sealed evaluator. Locally:
   `evidence_files_checked: 7`, `replayed_files: 7`).
 - Standard receipt: `verification.json`; package checksums: `SHA256SUMS`
   (51 files, 0 failures).
-- No remote, public, merged or archival action was taken. `outputs/Program/Deferred.json`
+- No remote, public, merged or archival action was taken. `outputs/Program/Research.json`
   remains unchanged.

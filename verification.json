@@ -6,21 +6,21 @@
     "instances": 20
   },
   "code_files_sha256": {
-    "pb_study/__init__.py": "7e4366e4b0de532231276ab5d917177fe8ac3457174e458510937b9bae9b89a8",
+    "pb_study/__init__.py": "a585f4dfe603fc42cced5fcbc7a95eeea960717cc5f506d44077f05896c574d4",
     "pb_study/allocation.py": "34f7a301297c3834d43040699dfc011d255f620aa99bbeca9cad57221b7014b8",
     "pb_study/evaluator.py": "fe4c2645b228e27ee527ced8310a88fda9c8089226efc853b395c39cfa581a31",
     "pb_study/masking.py": "2c7e46c9af47fabf9beffb76d08932a23d5a7b69491bff3f089a846fb0df3f2b",
     "pb_study/model.py": "003eb19bd924b7b400d3550a797531367a153a62cc95aabd1ea12d4c8314c65e",
     "pb_study/pb_format.py": "f91b68e389d488fcd9f561d7f019e5d38ec698013ba68c0e5efe2da881d4309f",
     "pb_study/policy.py": "cb9dcdad3d611dafc2699e783ed1d2f601381a98d2bf7923e33f731974e276ac",
-    "pb_study/study.py": "46f36a8cfb5956513651be08b7a8cd78fc56ca88d08954c822e4cb28d00034b0",
-    "run.sh": "4d20c814bd775b247e04537446b6cdf463e5a1f343f8c906d9684b1c33c3e83e",
+    "pb_study/study.py": "59d0ce9a2dc1e9fc7a70314c8957f450f7bac21ae77ebdd7d3af02530b20af7c",
+    "run.sh": "409e97d99082e0261a96af5c094e677c1482c4982874bc7966b6149d695d9eaf",
     "tests/test_allocation.py": "df7ca6e46ec9730abadfbf3dbe66416d15e5b431fbd07558fe6b994e1873c9f0",
     "tests/test_model.py": "5048a33de201eaa315bc1d0d5728dab39e7b82682dc381e9939c02f6fe2cdbba",
     "tests/test_pb_format.py": "57a90cac84e62e6700b5de8eaa4b36e643a51836ae804db6bd4a35678b47cbb3",
     "tests/test_sealing.py": "9099967904f69e111e13734e0971253e87c6eb7a3cd931ee8af45e3d6f2abd5d",
     "tests/test_study.py": "eb55c478f1dc7c9d9bd224889252ce941e70a10e664e655d7c3c710f66c6b590",
-    "tools/make_receipt.py": "bc001312f1c5d3dbae3e8da5ac9ef2e88ef5f3bd60ec7069158232452d2f0caa"
+    "tools/make_receipt.py": "e2e3f863a922ee7e91c917f552cfc1bc3bd80e5b323b6b4b39c24757df6ccaf1"
   },
   "data": {
     "ballots": 7014,
@@ -51,38 +51,37 @@
     "source_manifest": "data/source.json",
     "source_manifest_sha256": "5ff1024c4152863be268046a6c2f4dd5c06af8279882b952c82d424a4dde68be"
   },
-  "deferred_rank": 20,
   "evidence": {
     "files_sha256": {
       "allocation-checks.json": "d0213af85d5606cd724cce152dc413ffb7350462a07549a64af186b2f9849d31",
       "analysis.json": "8ff94e8145aa9cba70605a6a0b91a463214cce7589919112f7fafd489d1fb03d",
       "district-summary.csv": "7a682e61612f5f8db8855f115a2e80e1bfbbf9a8a1be0b0a1b23001a77998d23",
-      "protocol.json": "c2bd0130184d2b6e27cf6ae75d4ab5153b309a9e7039f2bc056b1569abb30d01",
-      "report.md": "4f4c5b5957bd2f0cb27e6674b5b6878c169698e77cecaa9353933bbaf5531d53",
+      "protocol.json": "c027a687ab03db2292f8159c18a3dfe239153481f8f7a06c8f70fdc3dcbf5213",
+      "report.md": "41b3e326a0b53ad59b443186dd8703a0c016f74a0abe146a7df3e0f9928de11c",
       "sample-traces.json": "278f4a538265c4394d47b353bf3a738906f38ec2bf38ea155cd50f89054f97fb",
       "world-results.json": "b2c7522c8ec35eea006c40cf51142ac1b201c92318072faa0f8a9adfc4f28657"
     },
     "manifest": "evidence/manifest.json",
-    "manifest_sha256": "19501fae6aed9990d12d74e130ac9045c225df4e84e3801ddad671f9b660ca04",
+    "manifest_sha256": "606fe922f813363f1018cf38c7c46f2c8a67dc37121b2dfb02e66d7ef13064eb",
     "replay": {
       "command": "PYTHON=python3.13 sh run.sh verify",
       "evidence_files_checked": 7,
       "log": "verification/replay.log",
-      "log_sha256": "549fccbb12fa1821a4c9adee224aa4fbdd2f802434427819020cf5b420629719",
+      "log_sha256": "c2ba30de478a9d0967f467a3c0f9ba94e8018a2aa9f9907170b1aba733dc8b33",
       "ok": true,
       "replayed_files": 7
     },
     "study_run_log": "verification/study.log",
-    "study_run_log_sha256": "be9009549e7b306b1ee60e73953621c4fe5047d6ef729a8dfa731c1f541f123d"
+    "study_run_log_sha256": "c2b363e6792bce653f21096023d7aeda8eaf17b2086fc0e442c963d3a9314931"
   },
   "id": "20",
   "name": "gnn-domain-participatory-budgeting",
   "promotion_gate": {
-    "broader_empirical_or_population_claims": "deferred",
+    "broader_empirical_or_population_claims": "out of scope",
     "local_checkable_complete_ballot_allocations": true,
     "local_sealed_evaluator_preserved": true,
     "local_synthetic_gate_satisfied": true,
-    "original_deferred_entry_modified": false
+    "original_program_entry_modified": false
   },
   "python": "3.13.18",
   "release": {
@@ -92,6 +91,7 @@
     "state": "local exploratory candidate, unreleased",
     "uploaded": false
   },
+  "research_rank": 20,
   "results": {
     "primary-mask0.70-budget200": {
       "mask_rate": 0.7,
@@ -410,7 +410,7 @@
       "worlds_per_policy": 80
     }
   },
-  "schema": "gnn-deferred-study-verification/v1",
+  "schema": "gnn-research-study-verification/v1",
   "stage": "exploratory-local-pilot",
   "test_runs": {
     "Python 3.13.18": {
@@ -426,8 +426,8 @@
   },
   "verification_logs_sha256": {
     "verification/check.log": "936d7346464c8a96281fbac52b22999a5e97e75cd45bed1be53c403e3a923125",
-    "verification/replay.log": "549fccbb12fa1821a4c9adee224aa4fbdd2f802434427819020cf5b420629719",
-    "verification/study.log": "be9009549e7b306b1ee60e73953621c4fe5047d6ef729a8dfa731c1f541f123d",
+    "verification/replay.log": "c2ba30de478a9d0967f467a3c0f9ba94e8018a2aa9f9907170b1aba733dc8b33",
+    "verification/study.log": "c2b363e6792bce653f21096023d7aeda8eaf17b2086fc0e442c963d3a9314931",
     "verification/test-index.csv": "f6d8573c9f524279878dd2d4a17376297c0622fb374540fbe27bb578127fb659"
   },
   "verified_utc": "2026-12-22T23:35:26+00:00"

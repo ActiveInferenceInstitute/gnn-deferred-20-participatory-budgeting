@@ -38,7 +38,7 @@ outputs and writes the offline edition and receipt.
 : Evidence map from reported claims to local records and scope. {#tbl:evidence-map}
 
 The historical local pilot receipt is `verification.json` (schema
-`gnn-deferred-study-verification/v1`), with logs and test inventory under `verification/`. The
+`gnn-research-study-verification/v1`), with logs and test inventory under `verification/`. The
 paper receipt is `paper/receipt.json`; it records page count, figure count, offline HTML digest,
 PDF digest, source revision, release status and evidence manifest digest. The tracked manuscript
 artifacts are `paper/gnn-domain-participatory-budgeting.pdf` and `.html`.

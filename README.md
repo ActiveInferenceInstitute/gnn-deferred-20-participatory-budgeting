@@ -1,7 +1,6 @@
 # Participatory budgeting: whose priorities remain uncertain after the vote?
 
-**Status: unreleased research preprint; no DOI assigned.** Publication-ready manuscript for Deferred
-Study 20 of the Active Inference Institute GNN program, with the verified pilot code, raw Pabulib
+**Status: unreleased research preprint; no DOI assigned.** Publication-ready manuscript for GNN Research Study 20 of the Active Inference Institute GNN program, with the verified pilot code, raw Pabulib
 data, evidence, tests, local receipt, six-chapter manuscript and tracked PDF, HTML and offline receipt.
 
 ## Question

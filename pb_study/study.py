@@ -1,4 +1,4 @@
-"""Reproducible exploratory study for Deferred 20 (participatory budgeting).
+"""Reproducible exploratory study for GNN Research Study 20 (participatory budgeting).
 
 Run from the study directory:
     PYTHONPATH=. python3.13 -m pb_study.study run --out evidence
@@ -184,7 +184,7 @@ def collect_protocol_metadata(instances: list[Instance]) -> dict[str, Any]:
         )
     return {
         "schema": "pb-elicitation-protocol/v1",
-        "study": "Deferred Study 20: Participatory budgeting and preference discovery",
+        "study": "GNN Research Study 20: Participatory budgeting and preference discovery",
         "date": "2026-12-22",
         "release_boundary": "Local exploratory pilot only. No remote writes, publication, merge or deposit.",
         "data": {
@@ -399,7 +399,7 @@ def write_report(path: Path, analysis: dict[str, Any], checks: list[dict[str, An
     lines = [
         "# Participatory budgeting elicitation pilot",
         "",
-        "Local exploratory evidence for Deferred Study 20. No remote writes or public release occurred.",
+        "Local exploratory evidence for GNN Research Study 20. No remote writes or public release occurred.",
         "",
         f"Data: {len(checks)} Toulouse 2022 Pabulib district ballot sets; "
         f"{sum(row['voters'] for row in checks)} recorded complete ballots; "
