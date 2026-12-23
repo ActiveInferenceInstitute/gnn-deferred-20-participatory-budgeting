@@ -36,8 +36,8 @@ PYTHON=python3.15 sh run.sh paper   # requires TEMPLATE_ROOT pinned Template che
 `sh run.sh check` runs the 36 pilot tests plus publication checks. `sh run.sh verify` replays the
 full evidence grid in a temporary directory (about seven minutes on the original host) and requires
 byte-for-byte equality. `sh run.sh evidence` verifies committed evidence and data-source manifest
-hashes quickly without rewriting evidence. Tracked artifacts are `paper/gnn-deferred-20-participatory-budgeting.pdf`,
-`paper/gnn-deferred-20-participatory-budgeting.html` and `paper/receipt.json`.
+hashes quickly without rewriting evidence. Tracked artifacts are `paper/gnn-domain-participatory-budgeting.pdf`,
+`paper/gnn-domain-participatory-budgeting.html` and `paper/receipt.json`.
 
 ## Scope and boundary
 
