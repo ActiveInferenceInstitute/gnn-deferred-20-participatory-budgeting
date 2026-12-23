@@ -67,12 +67,12 @@
       "command": "PYTHON=python3.13 sh run.sh verify",
       "evidence_files_checked": 7,
       "log": "verification/replay.log",
-      "log_sha256": "c2ba30de478a9d0967f467a3c0f9ba94e8018a2aa9f9907170b1aba733dc8b33",
+      "log_sha256": "24a9fcff31bceae87eacdc573728513bc897252879cdb0300ea871b30fd14c38",
       "ok": true,
       "replayed_files": 7
     },
     "study_run_log": "verification/study.log",
-    "study_run_log_sha256": "c2b363e6792bce653f21096023d7aeda8eaf17b2086fc0e442c963d3a9314931"
+    "study_run_log_sha256": "94bff68063b4ae1bbb5239604fbc2767ddb9ecef14348c7f4108af26c87e30e8"
   },
   "id": "20",
   "name": "gnn-domain-participatory-budgeting",
@@ -426,8 +426,8 @@
   },
   "verification_logs_sha256": {
     "verification/check.log": "936d7346464c8a96281fbac52b22999a5e97e75cd45bed1be53c403e3a923125",
-    "verification/replay.log": "c2ba30de478a9d0967f467a3c0f9ba94e8018a2aa9f9907170b1aba733dc8b33",
-    "verification/study.log": "c2b363e6792bce653f21096023d7aeda8eaf17b2086fc0e442c963d3a9314931",
+    "verification/replay.log": "24a9fcff31bceae87eacdc573728513bc897252879cdb0300ea871b30fd14c38",
+    "verification/study.log": "94bff68063b4ae1bbb5239604fbc2767ddb9ecef14348c7f4108af26c87e30e8",
     "verification/test-index.csv": "f6d8573c9f524279878dd2d4a17376297c0622fb374540fbe27bb578127fb659"
   },
   "verified_utc": "2026-12-22T23:35:26+00:00"
