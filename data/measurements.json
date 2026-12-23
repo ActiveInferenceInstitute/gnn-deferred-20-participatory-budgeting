@@ -8487,15 +8487,15 @@
           "setting_index": 3
         }
       ],
-      "study": "Deferred Study 20: Participatory budgeting and preference discovery"
+      "study": "GNN Research Study 20: Participatory budgeting and preference discovery"
     }
   },
   "evidence_files_sha256": {
     "allocation-checks.json": "d0213af85d5606cd724cce152dc413ffb7350462a07549a64af186b2f9849d31",
     "analysis.json": "8ff94e8145aa9cba70605a6a0b91a463214cce7589919112f7fafd489d1fb03d",
-    "protocol.json": "c2bd0130184d2b6e27cf6ae75d4ab5153b309a9e7039f2bc056b1569abb30d01"
+    "protocol.json": "c027a687ab03db2292f8159c18a3dfe239153481f8f7a06c8f70fdc3dcbf5213"
   },
-  "evidence_manifest_sha256": "19501fae6aed9990d12d74e130ac9045c225df4e84e3801ddad671f9b660ca04",
+  "evidence_manifest_sha256": "606fe922f813363f1018cf38c7c46f2c8a67dc37121b2dfb02e66d7ef13064eb",
   "study": "20",
   "title": "Participatory budgeting"
 }

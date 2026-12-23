@@ -1,22 +1,40 @@
 cff-version: 1.2.0
-title: "Participatory budgeting: whose priorities remain uncertain after the vote?"
-message: "Preprint manuscript; unreleased, no DOI assigned."
-type: preprint
+message: "Cite the DOI below for the preprint. Cite the exact software version for computational reuse."
+title: "gnn-domain-participatory-budgeting — Participatory budgeting: whose priorities remain uncertain after the vote?"
+type: software
 authors:
-  - family-names: Friedman
-    given-names: Daniel Ari
-    affiliation: Active Inference Institute
-    orcid: https://orcid.org/0000-0001-6232-9096
-version: "2026.12.23"
+  - name: Active Inference Institute
 license: Apache-2.0
-repository-code: https://github.com/ActiveInferenceInstitute/gnn-domain-participatory-budgeting
+version: "2026.12.23"
 abstract: >-
-  A sealed-ballot elicitation pilot on all 20 Toulouse 2022 Pabulib district ballot sets under a fixed greedy-approval
-  rule, comparing uniform and uncertainty-directed queries under synthetic ballot dropout with evaluator-only group checks.
+  A sealed-ballot elicitation pilot on all 20 Toulouse 2022 Pabulib district ballot sets under a
+  fixed greedy-approval rule, comparing uniform and uncertainty-directed queries under synthetic
+  ballot dropout with evaluator-only group checks.
+repository-code: https://github.com/ActiveInferenceInstitute/gnn-domain-participatory-budgeting
+date-released: "2026-12-23"
 keywords:
-  - participatory budgeting
-  - preference elicitation
-  - uncertainty sampling
-  - Pabulib
-  - representation
-  - reproducibility
+  - "participatory budgeting"
+  - "preference elicitation"
+  - "uncertainty sampling"
+  - "Pabulib"
+  - "representation"
+  - "reproducibility"
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25581002
+    description: "Version DOI for v2026.12.23"
+  - type: doi
+    value: 10.5281/zenodo.25581001
+    description: "Concept DOI for the preprint series"
+preferred-citation:
+  type: unpublished
+  title: "Participatory budgeting: whose priorities remain uncertain after the vote?"
+  authors:
+    - family-names: Friedman
+      given-names: Daniel Ari
+      affiliation: Active Inference Institute
+      orcid: https://orcid.org/0000-0001-6232-9096
+  doi: 10.5281/zenodo.25581002
+  year: 2026
+  version: "2026.12.23"
+  url: https://doi.org/10.5281/zenodo.25581002

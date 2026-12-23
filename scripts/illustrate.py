@@ -95,7 +95,7 @@ def cover(a):
         f"95% interval [{cg['ci95_low']:+.4f}, {cg['ci95_high']:+.4f}]", fc="#fff1e8", ec=ORANGE, fs=9.2)
     box(ax, 0.0, 0.10, 0.48, 0.38, "GATE\n20/20 allocations\nbudget-checkable", fs=9.0)
     box(ax, 0.52, 0.10, 0.48, 0.38, "SCOPE\none city/year\nsynthetic dropout", fs=9.0)
-    fig.text(0.04, 0.025, "Deferred Study 20 - Pabulib Toulouse 2022; synthetic missingness; no population-representation or causal claim.",
+    fig.text(0.04, 0.025, "GNN Research Study 20 - Pabulib Toulouse 2022; synthetic missingness; no population-representation or causal claim.",
              fontsize=8.5, color=GREY)
     fig.savefig(FIG / "cover.png", dpi=150, facecolor="white"); plt.close(fig)
 

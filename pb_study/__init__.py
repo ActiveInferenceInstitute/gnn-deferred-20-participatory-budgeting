@@ -1,4 +1,4 @@
-"""Local exploratory pilot for Deferred Study 20 (participatory budgeting).
+"""Local exploratory pilot for GNN Research Study 20 (participatory budgeting).
 
 The package keeps complete ballots behind an evaluator boundary. Policies see
 only observed ballots, revealed cells, project costs and a fixed query budget.

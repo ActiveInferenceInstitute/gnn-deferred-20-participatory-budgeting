@@ -8,7 +8,7 @@ change how well small preference groups or supporters of rare projects are repre
 the complete-ballot allocation?
 
 This paper asks **whose priorities remain uncertain after the vote** in a controlled study of
-ballot elicitation. It belongs to the Active Inference Institute GNN program's Deferred Study
+ballot elicitation. It belongs to the Active Inference Institute GNN program's GNN Research Study
 series, which converts program proposals into verified local studies with explicit gates,
 receipts and scope boundaries. The Pabulib library provides real participatory-budgeting ballot
 data and analysis tools [@pabulib; @faliszewski2023pabulib], making it possible to anchor the study
@@ -29,7 +29,7 @@ district budget. Third, we implement a sealed evaluator that masks ballot cells 
 dropout and compares uniform and uncertainty-directed cell queries with a bundle-aware posterior
 over observed ballot patterns. Fourth, we report paired district-level effects, sensitivity across
 dropout rates and query budgets, and evaluator-only group coverage checks while keeping empirical
-and population-representation claims deferred.
+and population-representation claims out of scope.
 
 ## Relation to prior work
 
