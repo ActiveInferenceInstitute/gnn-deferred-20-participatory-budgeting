@@ -1,6 +1,12 @@
 # Participatory budgeting: whose priorities remain uncertain after the vote?
 
-**Status: unreleased research preprint; no DOI assigned.** Publication-ready manuscript for GNN Research Study 20 of the Active Inference Institute GNN program, with the verified pilot code, raw Pabulib
+[Read the paper](paper/gnn-domain-participatory-budgeting.pdf) · [Manuscript source](docs/manuscript/) · [Reproduce the work](docs/release.md) · [Evidence](evidence/) · [Source release v2026.12.23](https://github.com/ActiveInferenceInstitute/gnn-domain-participatory-budgeting/tree/v2026.12.23)
+
+Daniel Ari Friedman · Active Inference Institute · [daniel@activeinference.institute](mailto:daniel@activeinference.institute)
+
+**Preprint** · [DOI 10.5281/zenodo.25581002](https://doi.org/10.5281/zenodo.25581002) · [Concept DOI 10.5281/zenodo.25581001](https://doi.org/10.5281/zenodo.25581001) · [Zenodo record 25581002](https://zenodo.org/records/25581002) · [Source release v2026.12.23](https://github.com/ActiveInferenceInstitute/gnn-domain-participatory-budgeting/releases/tag/v2026.12.23) · [Offline HTML](paper/gnn-domain-participatory-budgeting.html) · [Source on main](https://github.com/ActiveInferenceInstitute/gnn-domain-participatory-budgeting/tree/main)
+
+**Status: published research preprint; DOI [10.5281/zenodo.25581002](https://doi.org/10.5281/zenodo.25581002) · Source release [v2026.12.23](https://github.com/ActiveInferenceInstitute/gnn-domain-participatory-budgeting/tree/v2026.12.23).** Publication-ready manuscript for GNN Research Study 20 of the Active Inference Institute GNN program, with the verified pilot code, raw Pabulib
 data, evidence, tests, local receipt, six-chapter manuscript and tracked PDF, HTML and offline receipt.
 
 ## Question
