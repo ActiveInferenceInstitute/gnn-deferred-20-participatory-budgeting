@@ -1,0 +1,3824 @@
+{
+  "uncertainty": {
+    "district": 20,
+    "mask_seed": 1020000,
+    "metrics": {
+      "all_voter_coverage_gap": 0.0,
+      "estimated_rare_group_coverage": 0.246031746,
+      "estimated_small_group_coverage": 0.386524823,
+      "exact_match": 1.0,
+      "full_rare_group_coverage": 0.246031746,
+      "full_small_group_coverage": 0.386524823,
+      "jaccard": 1.0,
+      "queries_budget": 200.0,
+      "queries_used": 200.0,
+      "query_yes_rate": 0.07,
+      "rare_group_coverage_gap": 0.0,
+      "rare_hidden_share": 0.064171123,
+      "rare_query_lift": 0.935,
+      "rare_query_share": 0.06,
+      "small_group_coverage_gap": 0.0,
+      "small_hidden_share": 0.128342246,
+      "small_query_lift": 1.207708333,
+      "small_query_share": 0.155
+    },
+    "policy": "uncertainty",
+    "policy_seed": 2020000,
+    "public_trace": {
+      "estimated_allocation": [
+        162,
+        163,
+        164
+      ],
+      "estimated_totals": {
+        "158": 15.404666235,
+        "159": 28.541048483,
+        "160": 14.36535477,
+        "161": 20.206078189,
+        "162": 81.022159034,
+        "163": 170.881277815,
+        "164": 19.650238165,
+        "165": 28.732807158,
+        "166": 36.30779719,
+        "167": 56.601531427
+      },
+      "hidden_indices": [
+        0,
+        3,
+        4,
+        5,
+        6,
+        9,
+        10,
+        11,
+        13,
+        15,
+        16,
+        18,
+        19,
+        20,
+        22,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        34,
+        39,
+        40,
+        42,
+        43,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        54,
+        55,
+        56,
+        59,
+        61,
+        63,
+        65,
+        67,
+        69,
+        70,
+        71,
+        73,
+        74,
+        75,
+        76,
+        79,
+        80,
+        82,
+        85,
+        86,
+        88,
+        89,
+        91,
+        92,
+        93,
+        94,
+        98,
+        99,
+        101,
+        102,
+        106,
+        108,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        120,
+        123,
+        124,
+        125,
+        126,
+        127,
+        128,
+        129,
+        130,
+        131,
+        132,
+        133,
+        134,
+        136,
+        137,
+        138,
+        139,
+        140,
+        142,
+        144,
+        145,
+        148,
+        150,
+        151,
+        152,
+        153,
+        154,
+        155,
+        156,
+        158,
+        159,
+        160,
+        161,
+        164,
+        166,
+        167,
+        170,
+        171,
+        172,
+        173,
+        174,
+        175,
+        176,
+        177,
+        178,
+        179,
+        180,
+        181,
+        182,
+        183,
+        185,
+        186,
+        189,
+        190,
+        191,
+        192,
+        193,
+        194,
+        195,
+        198,
+        199,
+        200,
+        203,
+        204,
+        205,
+        207,
+        210,
+        211,
+        213,
+        214,
+        215,
+        216,
+        217,
+        218,
+        219,
+        225,
+        226,
+        227,
+        228,
+        229,
+        230,
+        234,
+        235,
+        237,
+        238,
+        240,
+        242,
+        243,
+        245,
+        250,
+        251,
+        252,
+        254,
+        255,
+        256,
+        258,
+        260,
+        261,
+        262,
+        263,
+        266,
+        269,
+        271,
+        275,
+        276,
+        277,
+        278,
+        279,
+        280,
+        282,
+        283,
+        284
+      ],
+      "observed_ballots": [
+        {
+          "approvals": [
+            162
+          ],
+          "voter_index": 1
+        },
+        {
+          "approvals": [
+            161,
+            162,
+            164
+          ],
+          "voter_index": 2
+        },
+        {
+          "approvals": [
+            159,
+            164
+          ],
+          "voter_index": 7
+        },
+        {
+          "approvals": [
+            162
+          ],
+          "voter_index": 8
+        },
+        {
+          "approvals": [
+            162,
+            166,
+            167
+          ],
+          "voter_index": 12
+        },
+        {
+          "approvals": [
+            163
+          ],
+          "voter_index": 14
+        },
+        {
+          "approvals": [
+            160,
+            164,
+            167
+          ],
+          "voter_index": 17
+        },
+        {
+          "approvals": [
+            163
+          ],
+          "voter_index": 21
+        },
+        {
+          "approvals": [
+            165
+          ],
+          "voter_index": 23
+        },
+        {
+          "approvals": [
+            163
+          ],
+          "voter_index": 33
+        },
+        {
+          "approvals": [
+            162
+          ],
+          "voter_index": 35
+        },
+        {
+          "approvals": [
+            163
+          ],
+          "voter_index": 36
+        },
+        {
+          "approvals": [
+            163
+          ],
+          "voter_index": 37
+        },
+        {
+          "approvals": [
+            162
+          ],
+          "voter_index": 38
+        },
+        {
+          "approvals": [
+            163
+          ],
+          "voter_index": 41
+        },
+        {
+          "approvals": [
+            163
+          ],
+          "voter_index": 44
+        },
+        {
+          "approvals": [
+            167
+          ],
+          "voter_index": 52
+        },
+        {
+          "approvals": [
+            163
+          ],
+          "voter_index": 53
+        },
+        {
+          "approvals": [
+            163
+          ],
+          "voter_index": 57
+        },
+        {
+          "approvals": [
+            162
+          ],
+          "voter_index": 58
+        },
+        {
+          "approvals": [
+            162
+          ],
+          "voter_index": 60
+        },
+        {
+          "approvals": [
+            163
+          ],
+          "voter_index": 62
+        },
+        {
+          "approvals": [
+            159,
+            162,
+            164
+          ],
+          "voter_index": 64
+        },
+        {
+          "approvals": [
+            159,
+            166,
+            167
+          ],
+          "voter_index": 66
+        },
+        {
+          "approvals": [
+            163
+          ],
+          "voter_index": 68
+        },
+        {
+          "approvals": [
+            163
+          ],
+          "voter_index": 72
+        },
+        {
+          "approvals": [
+            163
+          ],
+          "voter_index": 77
+        },
+        {
+          "approvals": [
+            159,
+            163,
+            167
+          ],
+          "voter_index": 78
+        },
+        {
+          "approvals": [
+            161,
+            162,
+            167
+          ],
+          "voter_index": 81
+        },
+        {
+          "approvals": [
+            163
+          ],
+          "voter_index": 83
+        },
+        {
+          "approvals": [
+            163
+          ],
+          "voter_index": 84
+        },
+        {
+          "approvals": [
+            163
+          ],
+          "voter_index": 87
+        },
+        {
+          "approvals": [
+            163
+          ],
+          "voter_index": 90
+        },
+        {
+          "approvals": [
+            160,
+            165,
+            167
+          ],
+          "voter_index": 95
+        },
+        {
+          "approvals": [
+            163
+          ],
+          "voter_index": 96
+        },
+        {
+          "approvals": [
+            163
+          ],
+          "voter_index": 97
+        },
+        {
+          "approvals": [
+            163
+          ],
+          "voter_index": 100
+        },
+        {
+          "approvals": [
+            163
+          ],
+          "voter_index": 103
+        },
+        {
+          "approvals": [
+            162
+          ],
+          "voter_index": 104
+        },
+        {
+          "approvals": [
+            163
+          ],
+          "voter_index": 105
+        },
+        {
+          "approvals": [
+            159,
+            162,
+            165
+          ],
+          "voter_index": 107
+        },
+        {
+          "approvals": [
+            163
+          ],
+          "voter_index": 109
+        },
+        {
+          "approvals": [
+            167
+          ],
+          "voter_index": 110
+        },
+        {
+          "approvals": [
+            162,
+            163,
+            164
+          ],
+          "voter_index": 111
+        },
+        {
+          "approvals": [
+            159,
+            166,
+            167
+          ],
+          "voter_index": 119
+        },
+        {
+          "approvals": [
+            165
+          ],
+          "voter_index": 121
+        },
+        {
+          "approvals": [
+            162
+          ],
+          "voter_index": 122
+        },
+        {
+          "approvals": [
+            162
+          ],
+          "voter_index": 135
+        },
+        {
+          "approvals": [
+            163,
+            167
+          ],
+          "voter_index": 141
+        },
+        {
+          "approvals": [
+            163
+          ],
+          "voter_index": 143
+        },
+        {
+          "approvals": [
+            158,
+            162,
+            163
+          ],
+          "voter_index": 146
+        },
+        {
+          "approvals": [
+            166,
+            167
+          ],
+          "voter_index": 147
+        },
+        {
+          "approvals": [
+            163
+          ],
+          "voter_index": 149
+        },
+        {
+          "approvals": [
+            163
+          ],
+          "voter_index": 157
+        },
+        {
+          "approvals": [
+            163
+          ],
+          "voter_index": 162
+        },
+        {
+          "approvals": [
+            159,
+            163,
+            167
+          ],
+          "voter_index": 163
+        },
+        {
+          "approvals": [
+            162
+          ],
+          "voter_index": 165
+        },
+        {
+          "approvals": [
+            163
+          ],
+          "voter_index": 168
+        },
+        {
+          "approvals": [
+            160,
+            163,
+            166
+          ],
+          "voter_index": 169
+        },
+        {
+          "approvals": [
+            167
+          ],
+          "voter_index": 184
+        },
+        {
+          "approvals": [
+            165
+          ],
+          "voter_index": 187
+        },
+        {
+          "approvals": [
+            161,
+            163,
+            165
+          ],
+          "voter_index": 188
+        },
+        {
+          "approvals": [
+            163
+          ],
+          "voter_index": 196
+        },
+        {
+          "approvals": [
+            163
+          ],
+          "voter_index": 197
+        },
+        {
+          "approvals": [
+            167
+          ],
+          "voter_index": 201
+        },
+        {
+          "approvals": [
+            161,
+            163
+          ],
+          "voter_index": 202
+        },
+        {
+          "approvals": [
+            163
+          ],
+          "voter_index": 206
+        },
+        {
+          "approvals": [
+            161,
+            163
+          ],
+          "voter_index": 208
+        },
+        {
+          "approvals": [
+            163
+          ],
+          "voter_index": 209
+        },
+        {
+          "approvals": [
+            159,
+            161,
+            165
+          ],
+          "voter_index": 212
+        },
+        {
+          "approvals": [
+            162,
+            166,
+            167
+          ],
+          "voter_index": 220
+        },
+        {
+          "approvals": [
+            163
+          ],
+          "voter_index": 221
+        },
+        {
+          "approvals": [
+            163
+          ],
+          "voter_index": 222
+        },
+        {
+          "approvals": [
+            163,
+            166
+          ],
+          "voter_index": 223
+        },
+        {
+          "approvals": [
+            162,
+            166,
+            167
+          ],
+          "voter_index": 224
+        },
+        {
+          "approvals": [
+            163
+          ],
+          "voter_index": 231
+        },
+        {
+          "approvals": [
+            162,
+            163,
+            167
+          ],
+          "voter_index": 232
+        },
+        {
+          "approvals": [
+            163
+          ],
+          "voter_index": 233
+        },
+        {
+          "approvals": [
+            166,
+            167
+          ],
+          "voter_index": 236
+        },
+        {
+          "approvals": [
+            163
+          ],
+          "voter_index": 239
+        },
+        {
+          "approvals": [
+            163
+          ],
+          "voter_index": 241
+        },
+        {
+          "approvals": [
+            162,
+            164,
+            166
+          ],
+          "voter_index": 244
+        },
+        {
+          "approvals": [
+            163
+          ],
+          "voter_index": 246
+        },
+        {
+          "approvals": [
+            163
+          ],
+          "voter_index": 247
+        },
+        {
+          "approvals": [
+            163
+          ],
+          "voter_index": 248
+        },
+        {
+          "approvals": [
+            163
+          ],
+          "voter_index": 249
+        },
+        {
+          "approvals": [
+            158,
+            163
+          ],
+          "voter_index": 253
+        },
+        {
+          "approvals": [
+            163
+          ],
+          "voter_index": 257
+        },
+        {
+          "approvals": [
+            162,
+            163,
+            165
+          ],
+          "voter_index": 259
+        },
+        {
+          "approvals": [
+            163
+          ],
+          "voter_index": 264
+        },
+        {
+          "approvals": [
+            159,
+            160,
+            162
+          ],
+          "voter_index": 265
+        },
+        {
+          "approvals": [
+            162
+          ],
+          "voter_index": 267
+        },
+        {
+          "approvals": [
+            163
+          ],
+          "voter_index": 268
+        },
+        {
+          "approvals": [
+            162
+          ],
+          "voter_index": 270
+        },
+        {
+          "approvals": [
+            158,
+            162,
+            166
+          ],
+          "voter_index": 272
+        },
+        {
+          "approvals": [
+            158,
+            162,
+            163
+          ],
+          "voter_index": 273
+        },
+        {
+          "approvals": [
+            165
+          ],
+          "voter_index": 274
+        },
+        {
+          "approvals": [
+            162
+          ],
+          "voter_index": 281
+        },
+        {
+          "approvals": [
+            158,
+            166,
+            167
+          ],
+          "voter_index": 285
+        }
+      ],
+      "project_ids": [
+        158,
+        159,
+        160,
+        161,
+        162,
+        163,
+        164,
+        165,
+        166,
+        167
+      ],
+      "queries": [
+        {
+          "project_id": 164,
+          "value": 0,
+          "voter_index": 112
+        },
+        {
+          "project_id": 164,
+          "value": 1,
+          "voter_index": 93
+        },
+        {
+          "project_id": 164,
+          "value": 0,
+          "voter_index": 39
+        },
+        {
+          "project_id": 164,
+          "value": 0,
+          "voter_index": 46
+        },
+        {
+          "project_id": 164,
+          "value": 0,
+          "voter_index": 261
+        },
+        {
+          "project_id": 164,
+          "value": 0,
+          "voter_index": 113
+        },
+        {
+          "project_id": 164,
+          "value": 0,
+          "voter_index": 186
+        },
+        {
+          "project_id": 164,
+          "value": 0,
+          "voter_index": 15
+        },
+        {
+          "project_id": 164,
+          "value": 0,
+          "voter_index": 125
+        },
+        {
+          "project_id": 164,
+          "value": 0,
+          "voter_index": 211
+        },
+        {
+          "project_id": 164,
+          "value": 0,
+          "voter_index": 214
+        },
+        {
+          "project_id": 164,
+          "value": 0,
+          "voter_index": 258
+        },
+        {
+          "project_id": 164,
+          "value": 0,
+          "voter_index": 284
+        },
+        {
+          "project_id": 164,
+          "value": 1,
+          "voter_index": 207
+        },
+        {
+          "project_id": 164,
+          "value": 0,
+          "voter_index": 27
+        },
+        {
+          "project_id": 164,
+          "value": 0,
+          "voter_index": 16
+        },
+        {
+          "project_id": 164,
+          "value": 0,
+          "voter_index": 34
+        },
+        {
+          "project_id": 164,
+          "value": 0,
+          "voter_index": 254
+        },
+        {
+          "project_id": 164,
+          "value": 0,
+          "voter_index": 55
+        },
+        {
+          "project_id": 164,
+          "value": 0,
+          "voter_index": 5
+        },
+        {
+          "project_id": 164,
+          "value": 1,
+          "voter_index": 6
+        },
+        {
+          "project_id": 164,
+          "value": 0,
+          "voter_index": 63
+        },
+        {
+          "project_id": 158,
+          "value": 0,
+          "voter_index": 173
+        },
+        {
+          "project_id": 164,
+          "value": 0,
+          "voter_index": 167
+        },
+        {
+          "project_id": 164,
+          "value": 0,
+          "voter_index": 102
+        },
+        {
+          "project_id": 158,
+          "value": 0,
+          "voter_index": 138
+        },
+        {
+          "project_id": 164,
+          "value": 0,
+          "voter_index": 238
+        },
+        {
+          "project_id": 158,
+          "value": 0,
+          "voter_index": 13
+        },
+        {
+          "project_id": 164,
+          "value": 0,
+          "voter_index": 195
+        },
+        {
+          "project_id": 164,
+          "value": 0,
+          "voter_index": 216
+        },
+        {
+          "project_id": 158,
+          "value": 0,
+          "voter_index": 235
+        },
+        {
+          "project_id": 164,
+          "value": 0,
+          "voter_index": 260
+        },
+        {
+          "project_id": 158,
+          "value": 0,
+          "voter_index": 229
+        },
+        {
+          "project_id": 164,
+          "value": 0,
+          "voter_index": 28
+        },
+        {
+          "project_id": 164,
+          "value": 0,
+          "voter_index": 240
+        },
+        {
+          "project_id": 158,
+          "value": 0,
+          "voter_index": 26
+        },
+        {
+          "project_id": 158,
+          "value": 0,
+          "voter_index": 172
+        },
+        {
+          "project_id": 164,
+          "value": 0,
+          "voter_index": 86
+        },
+        {
+          "project_id": 164,
+          "value": 0,
+          "voter_index": 190
+        },
+        {
+          "project_id": 158,
+          "value": 0,
+          "voter_index": 174
+        },
+        {
+          "project_id": 164,
+          "value": 0,
+          "voter_index": 106
+        },
+        {
+          "project_id": 158,
+          "value": 0,
+          "voter_index": 80
+        },
+        {
+          "project_id": 164,
+          "value": 0,
+          "voter_index": 173
+        },
+        {
+          "project_id": 158,
+          "value": 0,
+          "voter_index": 27
+        },
+        {
+          "project_id": 158,
+          "value": 0,
+          "voter_index": 86
+        },
+        {
+          "project_id": 164,
+          "value": 0,
+          "voter_index": 198
+        },
+        {
+          "project_id": 164,
+          "value": 1,
+          "voter_index": 166
+        },
+        {
+          "project_id": 164,
+          "value": 0,
+          "voter_index": 159
+        },
+        {
+          "project_id": 158,
+          "value": 0,
+          "voter_index": 108
+        },
+        {
+          "project_id": 164,
+          "value": 0,
+          "voter_index": 54
+        },
+        {
+          "project_id": 158,
+          "value": 0,
+          "voter_index": 238
+        },
+        {
+          "project_id": 164,
+          "value": 0,
+          "voter_index": 194
+        },
+        {
+          "project_id": 158,
+          "value": 0,
+          "voter_index": 226
+        },
+        {
+          "project_id": 158,
+          "value": 0,
+          "voter_index": 159
+        },
+        {
+          "project_id": 164,
+          "value": 0,
+          "voter_index": 117
+        },
+        {
+          "project_id": 164,
+          "value": 0,
+          "voter_index": 79
+        },
+        {
+          "project_id": 164,
+          "value": 0,
+          "voter_index": 69
+        },
+        {
+          "project_id": 164,
+          "value": 0,
+          "voter_index": 160
+        },
+        {
+          "project_id": 164,
+          "value": 0,
+          "voter_index": 70
+        },
+        {
+          "project_id": 158,
+          "value": 0,
+          "voter_index": 133
+        },
+        {
+          "project_id": 164,
+          "value": 0,
+          "voter_index": 151
+        },
+        {
+          "project_id": 164,
+          "value": 1,
+          "voter_index": 73
+        },
+        {
+          "project_id": 164,
+          "value": 0,
+          "voter_index": 156
+        },
+        {
+          "project_id": 158,
+          "value": 0,
+          "voter_index": 112
+        },
+        {
+          "project_id": 158,
+          "value": 0,
+          "voter_index": 175
+        },
+        {
+          "project_id": 158,
+          "value": 0,
+          "voter_index": 59
+        },
+        {
+          "project_id": 158,
+          "value": 0,
+          "voter_index": 46
+        },
+        {
+          "project_id": 164,
+          "value": 0,
+          "voter_index": 193
+        },
+        {
+          "project_id": 164,
+          "value": 0,
+          "voter_index": 228
+        },
+        {
+          "project_id": 158,
+          "value": 0,
+          "voter_index": 219
+        },
+        {
+          "project_id": 158,
+          "value": 0,
+          "voter_index": 25
+        },
+        {
+          "project_id": 158,
+          "value": 0,
+          "voter_index": 91
+        },
+        {
+          "project_id": 164,
+          "value": 0,
+          "voter_index": 148
+        },
+        {
+          "project_id": 158,
+          "value": 0,
+          "voter_index": 73
+        },
+        {
+          "project_id": 164,
+          "value": 0,
+          "voter_index": 183
+        },
+        {
+          "project_id": 164,
+          "value": 0,
+          "voter_index": 49
+        },
+        {
+          "project_id": 164,
+          "value": 0,
+          "voter_index": 229
+        },
+        {
+          "project_id": 164,
+          "value": 0,
+          "voter_index": 124
+        },
+        {
+          "project_id": 164,
+          "value": 0,
+          "voter_index": 91
+        },
+        {
+          "project_id": 158,
+          "value": 0,
+          "voter_index": 254
+        },
+        {
+          "project_id": 164,
+          "value": 0,
+          "voter_index": 67
+        },
+        {
+          "project_id": 164,
+          "value": 0,
+          "voter_index": 200
+        },
+        {
+          "project_id": 158,
+          "value": 0,
+          "voter_index": 71
+        },
+        {
+          "project_id": 164,
+          "value": 0,
+          "voter_index": 139
+        },
+        {
+          "project_id": 164,
+          "value": 0,
+          "voter_index": 9
+        },
+        {
+          "project_id": 164,
+          "value": 0,
+          "voter_index": 42
+        },
+        {
+          "project_id": 164,
+          "value": 0,
+          "voter_index": 85
+        },
+        {
+          "project_id": 164,
+          "value": 0,
+          "voter_index": 161
+        },
+        {
+          "project_id": 158,
+          "value": 0,
+          "voter_index": 118
+        },
+        {
+          "project_id": 164,
+          "value": 1,
+          "voter_index": 205
+        },
+        {
+          "project_id": 158,
+          "value": 0,
+          "voter_index": 240
+        },
+        {
+          "project_id": 164,
+          "value": 0,
+          "voter_index": 80
+        },
+        {
+          "project_id": 158,
+          "value": 0,
+          "voter_index": 258
+        },
+        {
+          "project_id": 164,
+          "value": 0,
+          "voter_index": 3
+        },
+        {
+          "project_id": 158,
+          "value": 0,
+          "voter_index": 195
+        },
+        {
+          "project_id": 158,
+          "value": 0,
+          "voter_index": 144
+        },
+        {
+          "project_id": 158,
+          "value": 0,
+          "voter_index": 216
+        },
+        {
+          "project_id": 164,
+          "value": 0,
+          "voter_index": 138
+        },
+        {
+          "project_id": 164,
+          "value": 0,
+          "voter_index": 181
+        },
+        {
+          "project_id": 164,
+          "value": 0,
+          "voter_index": 192
+        },
+        {
+          "project_id": 164,
+          "value": 0,
+          "voter_index": 128
+        },
+        {
+          "project_id": 158,
+          "value": 0,
+          "voter_index": 217
+        },
+        {
+          "project_id": 164,
+          "value": 0,
+          "voter_index": 153
+        },
+        {
+          "project_id": 158,
+          "value": 0,
+          "voter_index": 252
+        },
+        {
+          "project_id": 164,
+          "value": 0,
+          "voter_index": 75
+        },
+        {
+          "project_id": 164,
+          "value": 0,
+          "voter_index": 29
+        },
+        {
+          "project_id": 158,
+          "value": 0,
+          "voter_index": 266
+        },
+        {
+          "project_id": 164,
+          "value": 0,
+          "voter_index": 237
+        },
+        {
+          "project_id": 160,
+          "value": 0,
+          "voter_index": 133
+        },
+        {
+          "project_id": 158,
+          "value": 0,
+          "voter_index": 218
+        },
+        {
+          "project_id": 163,
+          "value": 1,
+          "voter_index": 92
+        },
+        {
+          "project_id": 158,
+          "value": 0,
+          "voter_index": 70
+        },
+        {
+          "project_id": 164,
+          "value": 0,
+          "voter_index": 43
+        },
+        {
+          "project_id": 164,
+          "value": 0,
+          "voter_index": 25
+        },
+        {
+          "project_id": 158,
+          "value": 0,
+          "voter_index": 205
+        },
+        {
+          "project_id": 158,
+          "value": 1,
+          "voter_index": 131
+        },
+        {
+          "project_id": 158,
+          "value": 0,
+          "voter_index": 123
+        },
+        {
+          "project_id": 158,
+          "value": 0,
+          "voter_index": 50
+        },
+        {
+          "project_id": 164,
+          "value": 0,
+          "voter_index": 116
+        },
+        {
+          "project_id": 160,
+          "value": 0,
+          "voter_index": 55
+        },
+        {
+          "project_id": 164,
+          "value": 0,
+          "voter_index": 40
+        },
+        {
+          "project_id": 158,
+          "value": 0,
+          "voter_index": 190
+        },
+        {
+          "project_id": 158,
+          "value": 1,
+          "voter_index": 242
+        },
+        {
+          "project_id": 164,
+          "value": 0,
+          "voter_index": 31
+        },
+        {
+          "project_id": 164,
+          "value": 0,
+          "voter_index": 155
+        },
+        {
+          "project_id": 164,
+          "value": 0,
+          "voter_index": 276
+        },
+        {
+          "project_id": 164,
+          "value": 0,
+          "voter_index": 178
+        },
+        {
+          "project_id": 158,
+          "value": 0,
+          "voter_index": 183
+        },
+        {
+          "project_id": 158,
+          "value": 0,
+          "voter_index": 45
+        },
+        {
+          "project_id": 164,
+          "value": 0,
+          "voter_index": 152
+        },
+        {
+          "project_id": 164,
+          "value": 0,
+          "voter_index": 0
+        },
+        {
+          "project_id": 158,
+          "value": 0,
+          "voter_index": 137
+        },
+        {
+          "project_id": 164,
+          "value": 0,
+          "voter_index": 108
+        },
+        {
+          "project_id": 158,
+          "value": 0,
+          "voter_index": 22
+        },
+        {
+          "project_id": 158,
+          "value": 0,
+          "voter_index": 85
+        },
+        {
+          "project_id": 164,
+          "value": 0,
+          "voter_index": 182
+        },
+        {
+          "project_id": 158,
+          "value": 0,
+          "voter_index": 186
+        },
+        {
+          "project_id": 158,
+          "value": 0,
+          "voter_index": 79
+        },
+        {
+          "project_id": 158,
+          "value": 0,
+          "voter_index": 89
+        },
+        {
+          "project_id": 164,
+          "value": 0,
+          "voter_index": 251
+        },
+        {
+          "project_id": 164,
+          "value": 0,
+          "voter_index": 94
+        },
+        {
+          "project_id": 158,
+          "value": 0,
+          "voter_index": 43
+        },
+        {
+          "project_id": 164,
+          "value": 0,
+          "voter_index": 145
+        },
+        {
+          "project_id": 164,
+          "value": 0,
+          "voter_index": 175
+        },
+        {
+          "project_id": 164,
+          "value": 0,
+          "voter_index": 130
+        },
+        {
+          "project_id": 164,
+          "value": 0,
+          "voter_index": 277
+        },
+        {
+          "project_id": 164,
+          "value": 0,
+          "voter_index": 234
+        },
+        {
+          "project_id": 164,
+          "value": 0,
+          "voter_index": 24
+        },
+        {
+          "project_id": 164,
+          "value": 0,
+          "voter_index": 76
+        },
+        {
+          "project_id": 164,
+          "value": 0,
+          "voter_index": 22
+        },
+        {
+          "project_id": 164,
+          "value": 0,
+          "voter_index": 204
+        },
+        {
+          "project_id": 164,
+          "value": 0,
+          "voter_index": 176
+        },
+        {
+          "project_id": 164,
+          "value": 0,
+          "voter_index": 132
+        },
+        {
+          "project_id": 164,
+          "value": 0,
+          "voter_index": 243
+        },
+        {
+          "project_id": 164,
+          "value": 0,
+          "voter_index": 51
+        },
+        {
+          "project_id": 164,
+          "value": 1,
+          "voter_index": 131
+        },
+        {
+          "project_id": 164,
+          "value": 0,
+          "voter_index": 171
+        },
+        {
+          "project_id": 164,
+          "value": 0,
+          "voter_index": 98
+        },
+        {
+          "project_id": 164,
+          "value": 0,
+          "voter_index": 74
+        },
+        {
+          "project_id": 158,
+          "value": 0,
+          "voter_index": 234
+        },
+        {
+          "project_id": 164,
+          "value": 0,
+          "voter_index": 179
+        },
+        {
+          "project_id": 164,
+          "value": 0,
+          "voter_index": 142
+        },
+        {
+          "project_id": 158,
+          "value": 0,
+          "voter_index": 29
+        },
+        {
+          "project_id": 164,
+          "value": 0,
+          "voter_index": 114
+        },
+        {
+          "project_id": 164,
+          "value": 0,
+          "voter_index": 144
+        },
+        {
+          "project_id": 158,
+          "value": 0,
+          "voter_index": 128
+        },
+        {
+          "project_id": 164,
+          "value": 1,
+          "voter_index": 226
+        },
+        {
+          "project_id": 158,
+          "value": 0,
+          "voter_index": 182
+        },
+        {
+          "project_id": 164,
+          "value": 0,
+          "voter_index": 137
+        },
+        {
+          "project_id": 158,
+          "value": 0,
+          "voter_index": 55
+        },
+        {
+          "project_id": 158,
+          "value": 0,
+          "voter_index": 210
+        },
+        {
+          "project_id": 164,
+          "value": 0,
+          "voter_index": 99
+        },
+        {
+          "project_id": 164,
+          "value": 0,
+          "voter_index": 118
+        },
+        {
+          "project_id": 158,
+          "value": 0,
+          "voter_index": 5
+        },
+        {
+          "project_id": 164,
+          "value": 0,
+          "voter_index": 32
+        },
+        {
+          "project_id": 164,
+          "value": 0,
+          "voter_index": 275
+        },
+        {
+          "project_id": 164,
+          "value": 0,
+          "voter_index": 48
+        },
+        {
+          "project_id": 164,
+          "value": 0,
+          "voter_index": 140
+        },
+        {
+          "project_id": 164,
+          "value": 0,
+          "voter_index": 56
+        },
+        {
+          "project_id": 164,
+          "value": 0,
+          "voter_index": 174
+        },
+        {
+          "project_id": 164,
+          "value": 0,
+          "voter_index": 45
+        },
+        {
+          "project_id": 164,
+          "value": 0,
+          "voter_index": 26
+        },
+        {
+          "project_id": 158,
+          "value": 0,
+          "voter_index": 18
+        },
+        {
+          "project_id": 160,
+          "value": 0,
+          "voter_index": 28
+        },
+        {
+          "project_id": 164,
+          "value": 0,
+          "voter_index": 65
+        },
+        {
+          "project_id": 164,
+          "value": 0,
+          "voter_index": 283
+        },
+        {
+          "project_id": 164,
+          "value": 1,
+          "voter_index": 13
+        },
+        {
+          "project_id": 158,
+          "value": 0,
+          "voter_index": 177
+        },
+        {
+          "project_id": 164,
+          "value": 0,
+          "voter_index": 158
+        },
+        {
+          "project_id": 163,
+          "value": 1,
+          "voter_index": 154
+        },
+        {
+          "project_id": 164,
+          "value": 0,
+          "voter_index": 256
+        },
+        {
+          "project_id": 164,
+          "value": 0,
+          "voter_index": 11
+        },
+        {
+          "project_id": 158,
+          "value": 0,
+          "voter_index": 225
+        },
+        {
+          "project_id": 158,
+          "value": 0,
+          "voter_index": 120
+        },
+        {
+          "project_id": 164,
+          "value": 0,
+          "voter_index": 136
+        },
+        {
+          "project_id": 158,
+          "value": 0,
+          "voter_index": 124
+        },
+        {
+          "project_id": 164,
+          "value": 0,
+          "voter_index": 19
+        },
+        {
+          "project_id": 164,
+          "value": 0,
+          "voter_index": 129
+        },
+        {
+          "project_id": 164,
+          "value": 0,
+          "voter_index": 180
+        },
+        {
+          "project_id": 164,
+          "value": 1,
+          "voter_index": 10
+        }
+      ],
+      "schema": "pb-elicitation-public-view/v1",
+      "voter_count": 286
+    },
+    "replicate": 0,
+    "selected": [
+      162,
+      163,
+      164
+    ],
+    "setting": "primary-mask0.70-budget200"
+  },
+  "uniform": {
+    "district": 20,
+    "mask_seed": 1020000,
+    "metrics": {
+      "all_voter_coverage_gap": 0.0,
+      "estimated_rare_group_coverage": 0.246031746,
+      "estimated_small_group_coverage": 0.386524823,
+      "exact_match": 1.0,
+      "full_rare_group_coverage": 0.246031746,
+      "full_small_group_coverage": 0.386524823,
+      "jaccard": 1.0,
+      "queries_budget": 200.0,
+      "queries_used": 200.0,
+      "query_yes_rate": 0.18,
+      "rare_group_coverage_gap": 0.0,
+      "rare_hidden_share": 0.064171123,
+      "rare_query_lift": 1.090833333,
+      "rare_query_share": 0.07,
+      "small_group_coverage_gap": 0.0,
+      "small_hidden_share": 0.128342246,
+      "small_query_lift": 0.973958333,
+      "small_query_share": 0.125
+    },
+    "policy": "uniform",
+    "policy_seed": 2020000,
+    "public_trace": {
+      "estimated_allocation": [
+        162,
+        163,
+        164
+      ],
+      "estimated_totals": {
+        "158": 17.544335539,
+        "159": 30.317583692,
+        "160": 14.956836579,
+        "161": 20.886951455,
+        "162": 81.472140492,
+        "163": 171.113220721,
+        "164": 21.169598193,
+        "165": 27.910374696,
+        "166": 39.09317545,
+        "167": 57.853799182
+      },
+      "hidden_indices": [
+        0,
+        3,
+        4,
+        5,
+        6,
+        9,
+        10,
+        11,
+        13,
+        15,
+        16,
+        18,
+        19,
+        20,
+        22,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        34,
+        39,
+        40,
+        42,
+        43,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        54,
+        55,
+        56,
+        59,
+        61,
+        63,
+        65,
+        67,
+        69,
+        70,
+        71,
+        73,
+        74,
+        75,
+        76,
+        79,
+        80,
+        82,
+        85,
+        86,
+        88,
+        89,
+        91,
+        92,
+        93,
+        94,
+        98,
+        99,
+        101,
+        102,
+        106,
+        108,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        120,
+        123,
+        124,
+        125,
+        126,
+        127,
+        128,
+        129,
+        130,
+        131,
+        132,
+        133,
+        134,
+        136,
+        137,
+        138,
+        139,
+        140,
+        142,
+        144,
+        145,
+        148,
+        150,
+        151,
+        152,
+        153,
+        154,
+        155,
+        156,
+        158,
+        159,
+        160,
+        161,
+        164,
+        166,
+        167,
+        170,
+        171,
+        172,
+        173,
+        174,
+        175,
+        176,
+        177,
+        178,
+        179,
+        180,
+        181,
+        182,
+        183,
+        185,
+        186,
+        189,
+        190,
+        191,
+        192,
+        193,
+        194,
+        195,
+        198,
+        199,
+        200,
+        203,
+        204,
+        205,
+        207,
+        210,
+        211,
+        213,
+        214,
+        215,
+        216,
+        217,
+        218,
+        219,
+        225,
+        226,
+        227,
+        228,
+        229,
+        230,
+        234,
+        235,
+        237,
+        238,
+        240,
+        242,
+        243,
+        245,
+        250,
+        251,
+        252,
+        254,
+        255,
+        256,
+        258,
+        260,
+        261,
+        262,
+        263,
+        266,
+        269,
+        271,
+        275,
+        276,
+        277,
+        278,
+        279,
+        280,
+        282,
+        283,
+        284
+      ],
+      "observed_ballots": [
+        {
+          "approvals": [
+            162
+          ],
+          "voter_index": 1
+        },
+        {
+          "approvals": [
+            161,
+            162,
+            164
+          ],
+          "voter_index": 2
+        },
+        {
+          "approvals": [
+            159,
+            164
+          ],
+          "voter_index": 7
+        },
+        {
+          "approvals": [
+            162
+          ],
+          "voter_index": 8
+        },
+        {
+          "approvals": [
+            162,
+            166,
+            167
+          ],
+          "voter_index": 12
+        },
+        {
+          "approvals": [
+            163
+          ],
+          "voter_index": 14
+        },
+        {
+          "approvals": [
+            160,
+            164,
+            167
+          ],
+          "voter_index": 17
+        },
+        {
+          "approvals": [
+            163
+          ],
+          "voter_index": 21
+        },
+        {
+          "approvals": [
+            165
+          ],
+          "voter_index": 23
+        },
+        {
+          "approvals": [
+            163
+          ],
+          "voter_index": 33
+        },
+        {
+          "approvals": [
+            162
+          ],
+          "voter_index": 35
+        },
+        {
+          "approvals": [
+            163
+          ],
+          "voter_index": 36
+        },
+        {
+          "approvals": [
+            163
+          ],
+          "voter_index": 37
+        },
+        {
+          "approvals": [
+            162
+          ],
+          "voter_index": 38
+        },
+        {
+          "approvals": [
+            163
+          ],
+          "voter_index": 41
+        },
+        {
+          "approvals": [
+            163
+          ],
+          "voter_index": 44
+        },
+        {
+          "approvals": [
+            167
+          ],
+          "voter_index": 52
+        },
+        {
+          "approvals": [
+            163
+          ],
+          "voter_index": 53
+        },
+        {
+          "approvals": [
+            163
+          ],
+          "voter_index": 57
+        },
+        {
+          "approvals": [
+            162
+          ],
+          "voter_index": 58
+        },
+        {
+          "approvals": [
+            162
+          ],
+          "voter_index": 60
+        },
+        {
+          "approvals": [
+            163
+          ],
+          "voter_index": 62
+        },
+        {
+          "approvals": [
+            159,
+            162,
+            164
+          ],
+          "voter_index": 64
+        },
+        {
+          "approvals": [
+            159,
+            166,
+            167
+          ],
+          "voter_index": 66
+        },
+        {
+          "approvals": [
+            163
+          ],
+          "voter_index": 68
+        },
+        {
+          "approvals": [
+            163
+          ],
+          "voter_index": 72
+        },
+        {
+          "approvals": [
+            163
+          ],
+          "voter_index": 77
+        },
+        {
+          "approvals": [
+            159,
+            163,
+            167
+          ],
+          "voter_index": 78
+        },
+        {
+          "approvals": [
+            161,
+            162,
+            167
+          ],
+          "voter_index": 81
+        },
+        {
+          "approvals": [
+            163
+          ],
+          "voter_index": 83
+        },
+        {
+          "approvals": [
+            163
+          ],
+          "voter_index": 84
+        },
+        {
+          "approvals": [
+            163
+          ],
+          "voter_index": 87
+        },
+        {
+          "approvals": [
+            163
+          ],
+          "voter_index": 90
+        },
+        {
+          "approvals": [
+            160,
+            165,
+            167
+          ],
+          "voter_index": 95
+        },
+        {
+          "approvals": [
+            163
+          ],
+          "voter_index": 96
+        },
+        {
+          "approvals": [
+            163
+          ],
+          "voter_index": 97
+        },
+        {
+          "approvals": [
+            163
+          ],
+          "voter_index": 100
+        },
+        {
+          "approvals": [
+            163
+          ],
+          "voter_index": 103
+        },
+        {
+          "approvals": [
+            162
+          ],
+          "voter_index": 104
+        },
+        {
+          "approvals": [
+            163
+          ],
+          "voter_index": 105
+        },
+        {
+          "approvals": [
+            159,
+            162,
+            165
+          ],
+          "voter_index": 107
+        },
+        {
+          "approvals": [
+            163
+          ],
+          "voter_index": 109
+        },
+        {
+          "approvals": [
+            167
+          ],
+          "voter_index": 110
+        },
+        {
+          "approvals": [
+            162,
+            163,
+            164
+          ],
+          "voter_index": 111
+        },
+        {
+          "approvals": [
+            159,
+            166,
+            167
+          ],
+          "voter_index": 119
+        },
+        {
+          "approvals": [
+            165
+          ],
+          "voter_index": 121
+        },
+        {
+          "approvals": [
+            162
+          ],
+          "voter_index": 122
+        },
+        {
+          "approvals": [
+            162
+          ],
+          "voter_index": 135
+        },
+        {
+          "approvals": [
+            163,
+            167
+          ],
+          "voter_index": 141
+        },
+        {
+          "approvals": [
+            163
+          ],
+          "voter_index": 143
+        },
+        {
+          "approvals": [
+            158,
+            162,
+            163
+          ],
+          "voter_index": 146
+        },
+        {
+          "approvals": [
+            166,
+            167
+          ],
+          "voter_index": 147
+        },
+        {
+          "approvals": [
+            163
+          ],
+          "voter_index": 149
+        },
+        {
+          "approvals": [
+            163
+          ],
+          "voter_index": 157
+        },
+        {
+          "approvals": [
+            163
+          ],
+          "voter_index": 162
+        },
+        {
+          "approvals": [
+            159,
+            163,
+            167
+          ],
+          "voter_index": 163
+        },
+        {
+          "approvals": [
+            162
+          ],
+          "voter_index": 165
+        },
+        {
+          "approvals": [
+            163
+          ],
+          "voter_index": 168
+        },
+        {
+          "approvals": [
+            160,
+            163,
+            166
+          ],
+          "voter_index": 169
+        },
+        {
+          "approvals": [
+            167
+          ],
+          "voter_index": 184
+        },
+        {
+          "approvals": [
+            165
+          ],
+          "voter_index": 187
+        },
+        {
+          "approvals": [
+            161,
+            163,
+            165
+          ],
+          "voter_index": 188
+        },
+        {
+          "approvals": [
+            163
+          ],
+          "voter_index": 196
+        },
+        {
+          "approvals": [
+            163
+          ],
+          "voter_index": 197
+        },
+        {
+          "approvals": [
+            167
+          ],
+          "voter_index": 201
+        },
+        {
+          "approvals": [
+            161,
+            163
+          ],
+          "voter_index": 202
+        },
+        {
+          "approvals": [
+            163
+          ],
+          "voter_index": 206
+        },
+        {
+          "approvals": [
+            161,
+            163
+          ],
+          "voter_index": 208
+        },
+        {
+          "approvals": [
+            163
+          ],
+          "voter_index": 209
+        },
+        {
+          "approvals": [
+            159,
+            161,
+            165
+          ],
+          "voter_index": 212
+        },
+        {
+          "approvals": [
+            162,
+            166,
+            167
+          ],
+          "voter_index": 220
+        },
+        {
+          "approvals": [
+            163
+          ],
+          "voter_index": 221
+        },
+        {
+          "approvals": [
+            163
+          ],
+          "voter_index": 222
+        },
+        {
+          "approvals": [
+            163,
+            166
+          ],
+          "voter_index": 223
+        },
+        {
+          "approvals": [
+            162,
+            166,
+            167
+          ],
+          "voter_index": 224
+        },
+        {
+          "approvals": [
+            163
+          ],
+          "voter_index": 231
+        },
+        {
+          "approvals": [
+            162,
+            163,
+            167
+          ],
+          "voter_index": 232
+        },
+        {
+          "approvals": [
+            163
+          ],
+          "voter_index": 233
+        },
+        {
+          "approvals": [
+            166,
+            167
+          ],
+          "voter_index": 236
+        },
+        {
+          "approvals": [
+            163
+          ],
+          "voter_index": 239
+        },
+        {
+          "approvals": [
+            163
+          ],
+          "voter_index": 241
+        },
+        {
+          "approvals": [
+            162,
+            164,
+            166
+          ],
+          "voter_index": 244
+        },
+        {
+          "approvals": [
+            163
+          ],
+          "voter_index": 246
+        },
+        {
+          "approvals": [
+            163
+          ],
+          "voter_index": 247
+        },
+        {
+          "approvals": [
+            163
+          ],
+          "voter_index": 248
+        },
+        {
+          "approvals": [
+            163
+          ],
+          "voter_index": 249
+        },
+        {
+          "approvals": [
+            158,
+            163
+          ],
+          "voter_index": 253
+        },
+        {
+          "approvals": [
+            163
+          ],
+          "voter_index": 257
+        },
+        {
+          "approvals": [
+            162,
+            163,
+            165
+          ],
+          "voter_index": 259
+        },
+        {
+          "approvals": [
+            163
+          ],
+          "voter_index": 264
+        },
+        {
+          "approvals": [
+            159,
+            160,
+            162
+          ],
+          "voter_index": 265
+        },
+        {
+          "approvals": [
+            162
+          ],
+          "voter_index": 267
+        },
+        {
+          "approvals": [
+            163
+          ],
+          "voter_index": 268
+        },
+        {
+          "approvals": [
+            162
+          ],
+          "voter_index": 270
+        },
+        {
+          "approvals": [
+            158,
+            162,
+            166
+          ],
+          "voter_index": 272
+        },
+        {
+          "approvals": [
+            158,
+            162,
+            163
+          ],
+          "voter_index": 273
+        },
+        {
+          "approvals": [
+            165
+          ],
+          "voter_index": 274
+        },
+        {
+          "approvals": [
+            162
+          ],
+          "voter_index": 281
+        },
+        {
+          "approvals": [
+            158,
+            166,
+            167
+          ],
+          "voter_index": 285
+        }
+      ],
+      "project_ids": [
+        158,
+        159,
+        160,
+        161,
+        162,
+        163,
+        164,
+        165,
+        166,
+        167
+      ],
+      "queries": [
+        {
+          "project_id": 165,
+          "value": 0,
+          "voter_index": 243
+        },
+        {
+          "project_id": 158,
+          "value": 0,
+          "voter_index": 74
+        },
+        {
+          "project_id": 158,
+          "value": 0,
+          "voter_index": 91
+        },
+        {
+          "project_id": 160,
+          "value": 0,
+          "voter_index": 271
+        },
+        {
+          "project_id": 159,
+          "value": 0,
+          "voter_index": 193
+        },
+        {
+          "project_id": 160,
+          "value": 0,
+          "voter_index": 171
+        },
+        {
+          "project_id": 158,
+          "value": 0,
+          "voter_index": 59
+        },
+        {
+          "project_id": 162,
+          "value": 0,
+          "voter_index": 54
+        },
+        {
+          "project_id": 161,
+          "value": 0,
+          "voter_index": 194
+        },
+        {
+          "project_id": 165,
+          "value": 0,
+          "voter_index": 145
+        },
+        {
+          "project_id": 158,
+          "value": 0,
+          "voter_index": 142
+        },
+        {
+          "project_id": 165,
+          "value": 0,
+          "voter_index": 211
+        },
+        {
+          "project_id": 162,
+          "value": 0,
+          "voter_index": 93
+        },
+        {
+          "project_id": 161,
+          "value": 0,
+          "voter_index": 93
+        },
+        {
+          "project_id": 158,
+          "value": 0,
+          "voter_index": 123
+        },
+        {
+          "project_id": 161,
+          "value": 0,
+          "voter_index": 150
+        },
+        {
+          "project_id": 160,
+          "value": 0,
+          "voter_index": 173
+        },
+        {
+          "project_id": 158,
+          "value": 0,
+          "voter_index": 25
+        },
+        {
+          "project_id": 164,
+          "value": 0,
+          "voter_index": 214
+        },
+        {
+          "project_id": 164,
+          "value": 0,
+          "voter_index": 16
+        },
+        {
+          "project_id": 164,
+          "value": 0,
+          "voter_index": 171
+        },
+        {
+          "project_id": 158,
+          "value": 0,
+          "voter_index": 254
+        },
+        {
+          "project_id": 161,
+          "value": 0,
+          "voter_index": 158
+        },
+        {
+          "project_id": 160,
+          "value": 0,
+          "voter_index": 5
+        },
+        {
+          "project_id": 164,
+          "value": 0,
+          "voter_index": 136
+        },
+        {
+          "project_id": 162,
+          "value": 0,
+          "voter_index": 74
+        },
+        {
+          "project_id": 166,
+          "value": 1,
+          "voter_index": 229
+        },
+        {
+          "project_id": 160,
+          "value": 0,
+          "voter_index": 91
+        },
+        {
+          "project_id": 166,
+          "value": 0,
+          "voter_index": 18
+        },
+        {
+          "project_id": 163,
+          "value": 0,
+          "voter_index": 138
+        },
+        {
+          "project_id": 164,
+          "value": 0,
+          "voter_index": 25
+        },
+        {
+          "project_id": 166,
+          "value": 0,
+          "voter_index": 126
+        },
+        {
+          "project_id": 161,
+          "value": 0,
+          "voter_index": 195
+        },
+        {
+          "project_id": 159,
+          "value": 0,
+          "voter_index": 269
+        },
+        {
+          "project_id": 161,
+          "value": 0,
+          "voter_index": 86
+        },
+        {
+          "project_id": 159,
+          "value": 0,
+          "voter_index": 148
+        },
+        {
+          "project_id": 165,
+          "value": 0,
+          "voter_index": 124
+        },
+        {
+          "project_id": 166,
+          "value": 0,
+          "voter_index": 250
+        },
+        {
+          "project_id": 159,
+          "value": 0,
+          "voter_index": 140
+        },
+        {
+          "project_id": 163,
+          "value": 1,
+          "voter_index": 235
+        },
+        {
+          "project_id": 161,
+          "value": 0,
+          "voter_index": 20
+        },
+        {
+          "project_id": 158,
+          "value": 0,
+          "voter_index": 114
+        },
+        {
+          "project_id": 163,
+          "value": 1,
+          "voter_index": 101
+        },
+        {
+          "project_id": 162,
+          "value": 1,
+          "voter_index": 140
+        },
+        {
+          "project_id": 163,
+          "value": 0,
+          "voter_index": 174
+        },
+        {
+          "project_id": 167,
+          "value": 0,
+          "voter_index": 139
+        },
+        {
+          "project_id": 161,
+          "value": 0,
+          "voter_index": 18
+        },
+        {
+          "project_id": 163,
+          "value": 1,
+          "voter_index": 28
+        },
+        {
+          "project_id": 159,
+          "value": 1,
+          "voter_index": 190
+        },
+        {
+          "project_id": 158,
+          "value": 0,
+          "voter_index": 199
+        },
+        {
+          "project_id": 166,
+          "value": 0,
+          "voter_index": 191
+        },
+        {
+          "project_id": 162,
+          "value": 0,
+          "voter_index": 22
+        },
+        {
+          "project_id": 159,
+          "value": 0,
+          "voter_index": 99
+        },
+        {
+          "project_id": 165,
+          "value": 0,
+          "voter_index": 166
+        },
+        {
+          "project_id": 167,
+          "value": 0,
+          "voter_index": 159
+        },
+        {
+          "project_id": 163,
+          "value": 1,
+          "voter_index": 180
+        },
+        {
+          "project_id": 158,
+          "value": 0,
+          "voter_index": 0
+        },
+        {
+          "project_id": 162,
+          "value": 0,
+          "voter_index": 211
+        },
+        {
+          "project_id": 158,
+          "value": 0,
+          "voter_index": 225
+        },
+        {
+          "project_id": 161,
+          "value": 0,
+          "voter_index": 91
+        },
+        {
+          "project_id": 158,
+          "value": 0,
+          "voter_index": 129
+        },
+        {
+          "project_id": 162,
+          "value": 0,
+          "voter_index": 131
+        },
+        {
+          "project_id": 161,
+          "value": 0,
+          "voter_index": 252
+        },
+        {
+          "project_id": 160,
+          "value": 0,
+          "voter_index": 211
+        },
+        {
+          "project_id": 165,
+          "value": 0,
+          "voter_index": 75
+        },
+        {
+          "project_id": 163,
+          "value": 1,
+          "voter_index": 152
+        },
+        {
+          "project_id": 160,
+          "value": 0,
+          "voter_index": 175
+        },
+        {
+          "project_id": 165,
+          "value": 0,
+          "voter_index": 29
+        },
+        {
+          "project_id": 166,
+          "value": 1,
+          "voter_index": 216
+        },
+        {
+          "project_id": 158,
+          "value": 0,
+          "voter_index": 262
+        },
+        {
+          "project_id": 162,
+          "value": 0,
+          "voter_index": 170
+        },
+        {
+          "project_id": 161,
+          "value": 0,
+          "voter_index": 183
+        },
+        {
+          "project_id": 165,
+          "value": 0,
+          "voter_index": 118
+        },
+        {
+          "project_id": 163,
+          "value": 1,
+          "voter_index": 156
+        },
+        {
+          "project_id": 162,
+          "value": 0,
+          "voter_index": 3
+        },
+        {
+          "project_id": 165,
+          "value": 0,
+          "voter_index": 0
+        },
+        {
+          "project_id": 162,
+          "value": 0,
+          "voter_index": 260
+        },
+        {
+          "project_id": 167,
+          "value": 0,
+          "voter_index": 67
+        },
+        {
+          "project_id": 162,
+          "value": 0,
+          "voter_index": 243
+        },
+        {
+          "project_id": 163,
+          "value": 1,
+          "voter_index": 42
+        },
+        {
+          "project_id": 158,
+          "value": 0,
+          "voter_index": 6
+        },
+        {
+          "project_id": 163,
+          "value": 0,
+          "voter_index": 175
+        },
+        {
+          "project_id": 164,
+          "value": 0,
+          "voter_index": 127
+        },
+        {
+          "project_id": 158,
+          "value": 0,
+          "voter_index": 24
+        },
+        {
+          "project_id": 164,
+          "value": 1,
+          "voter_index": 73
+        },
+        {
+          "project_id": 162,
+          "value": 0,
+          "voter_index": 118
+        },
+        {
+          "project_id": 164,
+          "value": 0,
+          "voter_index": 138
+        },
+        {
+          "project_id": 162,
+          "value": 0,
+          "voter_index": 136
+        },
+        {
+          "project_id": 167,
+          "value": 0,
+          "voter_index": 93
+        },
+        {
+          "project_id": 167,
+          "value": 0,
+          "voter_index": 210
+        },
+        {
+          "project_id": 158,
+          "value": 0,
+          "voter_index": 51
+        },
+        {
+          "project_id": 166,
+          "value": 0,
+          "voter_index": 76
+        },
+        {
+          "project_id": 161,
+          "value": 1,
+          "voter_index": 139
+        },
+        {
+          "project_id": 162,
+          "value": 0,
+          "voter_index": 79
+        },
+        {
+          "project_id": 159,
+          "value": 0,
+          "voter_index": 194
+        },
+        {
+          "project_id": 160,
+          "value": 0,
+          "voter_index": 10
+        },
+        {
+          "project_id": 160,
+          "value": 0,
+          "voter_index": 242
+        },
+        {
+          "project_id": 161,
+          "value": 0,
+          "voter_index": 79
+        },
+        {
+          "project_id": 162,
+          "value": 0,
+          "voter_index": 134
+        },
+        {
+          "project_id": 159,
+          "value": 0,
+          "voter_index": 234
+        },
+        {
+          "project_id": 166,
+          "value": 0,
+          "voter_index": 43
+        },
+        {
+          "project_id": 166,
+          "value": 0,
+          "voter_index": 123
+        },
+        {
+          "project_id": 159,
+          "value": 0,
+          "voter_index": 195
+        },
+        {
+          "project_id": 158,
+          "value": 0,
+          "voter_index": 228
+        },
+        {
+          "project_id": 162,
+          "value": 1,
+          "voter_index": 27
+        },
+        {
+          "project_id": 160,
+          "value": 0,
+          "voter_index": 50
+        },
+        {
+          "project_id": 164,
+          "value": 0,
+          "voter_index": 101
+        },
+        {
+          "project_id": 162,
+          "value": 1,
+          "voter_index": 108
+        },
+        {
+          "project_id": 158,
+          "value": 0,
+          "voter_index": 192
+        },
+        {
+          "project_id": 160,
+          "value": 0,
+          "voter_index": 174
+        },
+        {
+          "project_id": 161,
+          "value": 0,
+          "voter_index": 59
+        },
+        {
+          "project_id": 164,
+          "value": 0,
+          "voter_index": 48
+        },
+        {
+          "project_id": 158,
+          "value": 0,
+          "voter_index": 43
+        },
+        {
+          "project_id": 161,
+          "value": 0,
+          "voter_index": 148
+        },
+        {
+          "project_id": 164,
+          "value": 0,
+          "voter_index": 160
+        },
+        {
+          "project_id": 165,
+          "value": 0,
+          "voter_index": 194
+        },
+        {
+          "project_id": 162,
+          "value": 0,
+          "voter_index": 6
+        },
+        {
+          "project_id": 158,
+          "value": 0,
+          "voter_index": 48
+        },
+        {
+          "project_id": 159,
+          "value": 0,
+          "voter_index": 73
+        },
+        {
+          "project_id": 161,
+          "value": 0,
+          "voter_index": 131
+        },
+        {
+          "project_id": 161,
+          "value": 0,
+          "voter_index": 166
+        },
+        {
+          "project_id": 159,
+          "value": 0,
+          "voter_index": 191
+        },
+        {
+          "project_id": 162,
+          "value": 0,
+          "voter_index": 137
+        },
+        {
+          "project_id": 165,
+          "value": 0,
+          "voter_index": 59
+        },
+        {
+          "project_id": 163,
+          "value": 0,
+          "voter_index": 240
+        },
+        {
+          "project_id": 160,
+          "value": 0,
+          "voter_index": 217
+        },
+        {
+          "project_id": 159,
+          "value": 0,
+          "voter_index": 26
+        },
+        {
+          "project_id": 166,
+          "value": 1,
+          "voter_index": 230
+        },
+        {
+          "project_id": 162,
+          "value": 1,
+          "voter_index": 183
+        },
+        {
+          "project_id": 160,
+          "value": 0,
+          "voter_index": 16
+        },
+        {
+          "project_id": 167,
+          "value": 1,
+          "voter_index": 153
+        },
+        {
+          "project_id": 159,
+          "value": 1,
+          "voter_index": 258
+        },
+        {
+          "project_id": 162,
+          "value": 1,
+          "voter_index": 228
+        },
+        {
+          "project_id": 162,
+          "value": 0,
+          "voter_index": 195
+        },
+        {
+          "project_id": 159,
+          "value": 1,
+          "voter_index": 144
+        },
+        {
+          "project_id": 167,
+          "value": 0,
+          "voter_index": 161
+        },
+        {
+          "project_id": 161,
+          "value": 0,
+          "voter_index": 11
+        },
+        {
+          "project_id": 167,
+          "value": 0,
+          "voter_index": 155
+        },
+        {
+          "project_id": 163,
+          "value": 1,
+          "voter_index": 116
+        },
+        {
+          "project_id": 167,
+          "value": 0,
+          "voter_index": 207
+        },
+        {
+          "project_id": 158,
+          "value": 0,
+          "voter_index": 69
+        },
+        {
+          "project_id": 162,
+          "value": 1,
+          "voter_index": 242
+        },
+        {
+          "project_id": 163,
+          "value": 0,
+          "voter_index": 181
+        },
+        {
+          "project_id": 161,
+          "value": 0,
+          "voter_index": 218
+        },
+        {
+          "project_id": 159,
+          "value": 1,
+          "voter_index": 155
+        },
+        {
+          "project_id": 163,
+          "value": 1,
+          "voter_index": 203
+        },
+        {
+          "project_id": 162,
+          "value": 1,
+          "voter_index": 144
+        },
+        {
+          "project_id": 164,
+          "value": 0,
+          "voter_index": 59
+        },
+        {
+          "project_id": 160,
+          "value": 0,
+          "voter_index": 284
+        },
+        {
+          "project_id": 165,
+          "value": 0,
+          "voter_index": 283
+        },
+        {
+          "project_id": 166,
+          "value": 0,
+          "voter_index": 114
+        },
+        {
+          "project_id": 166,
+          "value": 0,
+          "voter_index": 205
+        },
+        {
+          "project_id": 163,
+          "value": 0,
+          "voter_index": 245
+        },
+        {
+          "project_id": 159,
+          "value": 0,
+          "voter_index": 6
+        },
+        {
+          "project_id": 166,
+          "value": 0,
+          "voter_index": 4
+        },
+        {
+          "project_id": 159,
+          "value": 0,
+          "voter_index": 74
+        },
+        {
+          "project_id": 158,
+          "value": 0,
+          "voter_index": 191
+        },
+        {
+          "project_id": 164,
+          "value": 0,
+          "voter_index": 144
+        },
+        {
+          "project_id": 161,
+          "value": 0,
+          "voter_index": 127
+        },
+        {
+          "project_id": 158,
+          "value": 0,
+          "voter_index": 136
+        },
+        {
+          "project_id": 161,
+          "value": 1,
+          "voter_index": 137
+        },
+        {
+          "project_id": 160,
+          "value": 0,
+          "voter_index": 116
+        },
+        {
+          "project_id": 162,
+          "value": 0,
+          "voter_index": 263
+        },
+        {
+          "project_id": 166,
+          "value": 0,
+          "voter_index": 0
+        },
+        {
+          "project_id": 163,
+          "value": 1,
+          "voter_index": 0
+        },
+        {
+          "project_id": 165,
+          "value": 0,
+          "voter_index": 116
+        },
+        {
+          "project_id": 167,
+          "value": 1,
+          "voter_index": 225
+        },
+        {
+          "project_id": 163,
+          "value": 0,
+          "voter_index": 108
+        },
+        {
+          "project_id": 161,
+          "value": 0,
+          "voter_index": 34
+        },
+        {
+          "project_id": 165,
+          "value": 0,
+          "voter_index": 263
+        },
+        {
+          "project_id": 164,
+          "value": 0,
+          "voter_index": 225
+        },
+        {
+          "project_id": 162,
+          "value": 0,
+          "voter_index": 4
+        },
+        {
+          "project_id": 163,
+          "value": 1,
+          "voter_index": 63
+        },
+        {
+          "project_id": 160,
+          "value": 0,
+          "voter_index": 59
+        },
+        {
+          "project_id": 166,
+          "value": 1,
+          "voter_index": 256
+        },
+        {
+          "project_id": 159,
+          "value": 0,
+          "voter_index": 180
+        },
+        {
+          "project_id": 165,
+          "value": 0,
+          "voter_index": 277
+        },
+        {
+          "project_id": 163,
+          "value": 1,
+          "voter_index": 31
+        },
+        {
+          "project_id": 166,
+          "value": 0,
+          "voter_index": 235
+        },
+        {
+          "project_id": 164,
+          "value": 0,
+          "voter_index": 125
+        },
+        {
+          "project_id": 165,
+          "value": 0,
+          "voter_index": 174
+        },
+        {
+          "project_id": 160,
+          "value": 0,
+          "voter_index": 177
+        },
+        {
+          "project_id": 160,
+          "value": 0,
+          "voter_index": 156
+        },
+        {
+          "project_id": 158,
+          "value": 0,
+          "voter_index": 205
+        },
+        {
+          "project_id": 162,
+          "value": 1,
+          "voter_index": 254
+        },
+        {
+          "project_id": 162,
+          "value": 0,
+          "voter_index": 42
+        },
+        {
+          "project_id": 163,
+          "value": 1,
+          "voter_index": 190
+        },
+        {
+          "project_id": 162,
+          "value": 0,
+          "voter_index": 5
+        },
+        {
+          "project_id": 167,
+          "value": 0,
+          "voter_index": 0
+        },
+        {
+          "project_id": 162,
+          "value": 0,
+          "voter_index": 193
+        },
+        {
+          "project_id": 158,
+          "value": 0,
+          "voter_index": 132
+        },
+        {
+          "project_id": 165,
+          "value": 0,
+          "voter_index": 260
+        },
+        {
+          "project_id": 164,
+          "value": 0,
+          "voter_index": 5
+        },
+        {
+          "project_id": 165,
+          "value": 0,
+          "voter_index": 237
+        },
+        {
+          "project_id": 164,
+          "value": 1,
+          "voter_index": 215
+        },
+        {
+          "project_id": 164,
+          "value": 0,
+          "voter_index": 277
+        },
+        {
+          "project_id": 164,
+          "value": 0,
+          "voter_index": 54
+        },
+        {
+          "project_id": 158,
+          "value": 1,
+          "voter_index": 242
+        },
+        {
+          "project_id": 164,
+          "value": 0,
+          "voter_index": 128
+        },
+        {
+          "project_id": 167,
+          "value": 0,
+          "voter_index": 102
+        }
+      ],
+      "schema": "pb-elicitation-public-view/v1",
+      "voter_count": 286
+    },
+    "replicate": 0,
+    "selected": [
+      162,
+      163,
+      164
+    ],
+    "setting": "primary-mask0.70-budget200"
+  }
+}

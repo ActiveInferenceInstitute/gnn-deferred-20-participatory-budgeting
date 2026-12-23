@@ -1,0 +1,3 @@
+# Design at a glance
+
+![Design at a glance: 20 Toulouse 2022 Pabulib district ballot sets (7,014 ballots, 199 projects); fixed greedy-approval rule; synthetic ballot dropout at 50%, 70% and 85%; 100- or 200-query budgets; uniform versus uncertainty-directed cell queries; and a sealed evaluator with evaluator-only small and rare preference groups.](figures/design.png){#fig:design width=100% fig-alt="Design at a glance: 20 Toulouse 2022 Pabulib district ballot sets (7,014 ballots, 199 projects); fixed greedy-approval rule; synthetic ballot dropout at 50%, 70% and 85%; 100- or 200-query budgets; uniform versus uncertainty-directed cell queries; and a sealed evaluator with evaluator-only small and rare preference groups."}

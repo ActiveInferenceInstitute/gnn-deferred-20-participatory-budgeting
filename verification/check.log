@@ -1,0 +1,41 @@
+test_every_corpus_reference_receipt_fits_budget (test_allocation.AllocationTests.test_every_corpus_reference_receipt_fits_budget) ... ok
+test_exact_budget_fits (test_allocation.AllocationTests.test_exact_budget_fits) ... ok
+test_fractional_estimated_totals_rank_stably (test_allocation.AllocationTests.test_fractional_estimated_totals_rank_stably) ... ok
+test_known_district_20_reference (test_allocation.AllocationTests.test_known_district_20_reference) ... ok
+test_receipt_verifies_and_detects_tampering (test_allocation.AllocationTests.test_receipt_verifies_and_detects_tampering) ... ok
+test_skip_over_budget_and_keep_scanning (test_allocation.AllocationTests.test_skip_over_budget_and_keep_scanning) ... ok
+test_tie_break_uses_smaller_project_id (test_allocation.AllocationTests.test_tie_break_uses_smaller_project_id) ... ok
+test_unknown_or_duplicate_project_rejected (test_allocation.AllocationTests.test_unknown_or_duplicate_project_rejected) ... ok
+test_conditional_probability_matches_laplace_counts (test_model.BundleModelTests.test_conditional_probability_matches_laplace_counts) ... ok
+test_estimate_totals_combines_observed_and_hidden (test_model.BundleModelTests.test_estimate_totals_combines_observed_and_hidden) ... ok
+test_evaluator_group_definitions_and_metrics (test_model.BundleModelTests.test_evaluator_group_definitions_and_metrics) ... ok
+test_incompatible_revealed_bits_use_maximum_match_fallback (test_model.BundleModelTests.test_incompatible_revealed_bits_use_maximum_match_fallback) ... ok
+test_observing_a_cell_updates_model (test_model.BundleModelTests.test_observing_a_cell_updates_model) ... ok
+test_posterior_probabilities_are_deterministic_and_bounded (test_model.BundleModelTests.test_posterior_probabilities_are_deterministic_and_bounded) ... ok
+test_zero_hidden_voters_gives_exact_probabilities (test_model.BundleModelTests.test_zero_hidden_voters_gives_exact_probabilities) ... ok
+test_all_instances_use_fixed_approval_greedy_domain (test_pb_format.PabulibFormatTests.test_all_instances_use_fixed_approval_greedy_domain) ... ok
+test_bad_meta_count_is_rejected (test_pb_format.PabulibFormatTests.test_bad_meta_count_is_rejected) ... ok
+test_duplicate_approval_is_rejected (test_pb_format.PabulibFormatTests.test_duplicate_approval_is_rejected) ... ok
+test_mutated_rule_is_rejected (test_pb_format.PabulibFormatTests.test_mutated_rule_is_rejected) ... ok
+test_twenty_toulouse_districts (test_pb_format.PabulibFormatTests.test_twenty_toulouse_districts) ... ok
+test_vote_lengths_and_ballot_uniqueness (test_pb_format.PabulibFormatTests.test_vote_lengths_and_ballot_uniqueness) ... ok
+test_duplicate_and_invalid_replies_rejected (test_sealing.SealingTests.test_duplicate_and_invalid_replies_rejected) ... ok
+test_masking_generator_takes_no_ballots (test_sealing.SealingTests.test_masking_generator_takes_no_ballots) ... ok
+test_observed_ballot_change_does_change_model (test_sealing.SealingTests.test_observed_ballot_change_does_change_model) ... ok
+test_observed_view_excludes_hidden_ballots (test_sealing.SealingTests.test_observed_view_excludes_hidden_ballots) ... ok
+test_policy_decision_is_invariant_to_hidden_ballot_contents (test_sealing.SealingTests.test_policy_decision_is_invariant_to_hidden_ballot_contents) ... ok
+test_public_trace_never_contains_unqueried_hidden_ballots (test_sealing.SealingTests.test_public_trace_never_contains_unqueried_hidden_ballots) ... ok
+test_allocation_checks_cover_all_districts (test_study.StudyContractTests.test_allocation_checks_cover_all_districts) ... ok
+test_metric_ranges (test_study.StudyContractTests.test_metric_ranges) ... ok
+test_protocol_metadata_pins_every_raw_file (test_study.StudyContractTests.test_protocol_metadata_pins_every_raw_file) ... ok
+test_public_trace_contains_only_queries_and_observed_ballots (test_study.StudyContractTests.test_public_trace_contains_only_queries_and_observed_ballots) ... ok
+test_setting_grid_is_fixed (test_study.StudyContractTests.test_setting_grid_is_fixed) ... ok
+test_summarize_uses_district_as_paired_unit (test_study.StudyContractTests.test_summarize_uses_district_as_paired_unit) ... ok
+test_uncertainty_policy_can_differ_from_uniform (test_study.StudyContractTests.test_uncertainty_policy_can_differ_from_uniform) ... ok
+test_world_is_deterministic_for_both_policies (test_study.StudyContractTests.test_world_is_deterministic_for_both_policies) ... ok
+test_world_queries_are_valid_and_budgeted (test_study.StudyContractTests.test_world_queries_are_valid_and_budgeted) ... ok
+
+----------------------------------------------------------------------
+Ran 36 tests in 0.299s
+
+OK

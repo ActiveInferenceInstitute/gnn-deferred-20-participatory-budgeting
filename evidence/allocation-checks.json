@@ -1,0 +1,1234 @@
+[
+  {
+    "allocation": {
+      "fits": [
+        {
+          "cost": 200000.0,
+          "estimated_approvals": 358.0,
+          "project_id": 5
+        },
+        {
+          "cost": 3000.0,
+          "estimated_approvals": 61.0,
+          "project_id": 6
+        },
+        {
+          "cost": 150000.0,
+          "estimated_approvals": 467.0,
+          "project_id": 7
+        },
+        {
+          "cost": 30000.0,
+          "estimated_approvals": 174.0,
+          "project_id": 9
+        },
+        {
+          "cost": 9000.0,
+          "estimated_approvals": 74.0,
+          "project_id": 11
+        },
+        {
+          "cost": 4000.0,
+          "estimated_approvals": 14.0,
+          "project_id": 13
+        }
+      ],
+      "remaining": 4000.0,
+      "rule": {
+        "budget": 400000.0,
+        "funding": "fund if cost <= remaining budget; skip otherwise",
+        "name": "greedy-approval",
+        "ranking": "estimated approvals descending; project_id ascending tie-break"
+      },
+      "selected": [
+        5,
+        6,
+        7,
+        9,
+        11,
+        13
+      ],
+      "spent": 396000.0,
+      "within_budget": true
+    },
+    "district": 1,
+    "file": "France_Toulouse_2022_1_-_Capitole_Arnaud_Bernard_Carmes.pb",
+    "pattern_groups": 81,
+    "projects": 10,
+    "rare_project_supporters": 43,
+    "rare_projects": [
+      10,
+      13
+    ],
+    "small_group_voters": 62,
+    "voters": 972
+  },
+  {
+    "allocation": {
+      "fits": [
+        {
+          "cost": 35000.0,
+          "estimated_approvals": 30.0,
+          "project_id": 14
+        },
+        {
+          "cost": 60000.0,
+          "estimated_approvals": 17.0,
+          "project_id": 15
+        },
+        {
+          "cost": 1200.0,
+          "estimated_approvals": 155.0,
+          "project_id": 17
+        },
+        {
+          "cost": 50000.0,
+          "estimated_approvals": 22.0,
+          "project_id": 18
+        },
+        {
+          "cost": 200000.0,
+          "estimated_approvals": 189.0,
+          "project_id": 19
+        },
+        {
+          "cost": 10000.0,
+          "estimated_approvals": 11.0,
+          "project_id": 20
+        },
+        {
+          "cost": 30000.0,
+          "estimated_approvals": 50.0,
+          "project_id": 21
+        },
+        {
+          "cost": 10700.0,
+          "estimated_approvals": 15.0,
+          "project_id": 198
+        }
+      ],
+      "remaining": 3100.0,
+      "rule": {
+        "budget": 400000.0,
+        "funding": "fund if cost <= remaining budget; skip otherwise",
+        "name": "greedy-approval",
+        "ranking": "estimated approvals descending; project_id ascending tie-break"
+      },
+      "selected": [
+        14,
+        15,
+        17,
+        18,
+        19,
+        20,
+        21,
+        198
+      ],
+      "spent": 396900.0,
+      "within_budget": true
+    },
+    "district": 2,
+    "file": "France_Toulouse_2022_2_-_Amidonniers_Compans-Caffarelli_Brouardel.pb",
+    "pattern_groups": 62,
+    "projects": 10,
+    "rare_project_supporters": 26,
+    "rare_projects": [
+      20,
+      198
+    ],
+    "small_group_voters": 58,
+    "voters": 404
+  },
+  {
+    "allocation": {
+      "fits": [
+        {
+          "cost": 35000.0,
+          "estimated_approvals": 19.0,
+          "project_id": 24
+        },
+        {
+          "cost": 200000.0,
+          "estimated_approvals": 95.0,
+          "project_id": 25
+        },
+        {
+          "cost": 30000.0,
+          "estimated_approvals": 94.0,
+          "project_id": 27
+        },
+        {
+          "cost": 75000.0,
+          "estimated_approvals": 64.0,
+          "project_id": 30
+        },
+        {
+          "cost": 10700.0,
+          "estimated_approvals": 11.0,
+          "project_id": 199
+        }
+      ],
+      "remaining": 49300.0,
+      "rule": {
+        "budget": 400000.0,
+        "funding": "fund if cost <= remaining budget; skip otherwise",
+        "name": "greedy-approval",
+        "ranking": "estimated approvals descending; project_id ascending tie-break"
+      },
+      "selected": [
+        24,
+        25,
+        27,
+        30,
+        199
+      ],
+      "spent": 350700.0,
+      "within_budget": true
+    },
+    "district": 3,
+    "file": "France_Toulouse_2022_3_-_Les_Chalets_Bayard_Belfort_Saint_Aubin_Dupuy.pb",
+    "pattern_groups": 64,
+    "projects": 10,
+    "rare_project_supporters": 27,
+    "rare_projects": [
+      28,
+      199
+    ],
+    "small_group_voters": 53,
+    "voters": 330
+  },
+  {
+    "allocation": {
+      "fits": [
+        {
+          "cost": 10000.0,
+          "estimated_approvals": 46.0,
+          "project_id": 100
+        },
+        {
+          "cost": 50000.0,
+          "estimated_approvals": 115.0,
+          "project_id": 102
+        },
+        {
+          "cost": 50000.0,
+          "estimated_approvals": 9.0,
+          "project_id": 104
+        },
+        {
+          "cost": 5320.0,
+          "estimated_approvals": 48.0,
+          "project_id": 105
+        },
+        {
+          "cost": 50000.0,
+          "estimated_approvals": 67.0,
+          "project_id": 106
+        },
+        {
+          "cost": 40000.0,
+          "estimated_approvals": 30.0,
+          "project_id": 107
+        },
+        {
+          "cost": 35000.0,
+          "estimated_approvals": 47.0,
+          "project_id": 108
+        },
+        {
+          "cost": 80000.0,
+          "estimated_approvals": 21.0,
+          "project_id": 202
+        }
+      ],
+      "remaining": 79680.0,
+      "rule": {
+        "budget": 400000.0,
+        "funding": "fund if cost <= remaining budget; skip otherwise",
+        "name": "greedy-approval",
+        "ranking": "estimated approvals descending; project_id ascending tie-break"
+      },
+      "selected": [
+        100,
+        102,
+        104,
+        105,
+        106,
+        107,
+        108,
+        202
+      ],
+      "spent": 320320.0,
+      "within_budget": true
+    },
+    "district": 4,
+    "file": "France_Toulouse_2022_4_-_Lapujade_Bonnefoy_Periole_Marengo_La_Colonne.pb",
+    "pattern_groups": 58,
+    "projects": 10,
+    "rare_project_supporters": 16,
+    "rare_projects": [
+      103,
+      104
+    ],
+    "small_group_voters": 41,
+    "voters": 253
+  },
+  {
+    "allocation": {
+      "fits": [
+        {
+          "cost": 50000.0,
+          "estimated_approvals": 56.0,
+          "project_id": 150
+        },
+        {
+          "cost": 50000.0,
+          "estimated_approvals": 113.0,
+          "project_id": 153
+        },
+        {
+          "cost": 30000.0,
+          "estimated_approvals": 63.0,
+          "project_id": 155
+        },
+        {
+          "cost": 200000.0,
+          "estimated_approvals": 178.0,
+          "project_id": 156
+        },
+        {
+          "cost": 70000.0,
+          "estimated_approvals": 128.0,
+          "project_id": 157
+        }
+      ],
+      "remaining": 0.0,
+      "rule": {
+        "budget": 400000.0,
+        "funding": "fund if cost <= remaining budget; skip otherwise",
+        "name": "greedy-approval",
+        "ranking": "estimated approvals descending; project_id ascending tie-break"
+      },
+      "selected": [
+        150,
+        153,
+        155,
+        156,
+        157
+      ],
+      "spent": 400000.0,
+      "within_budget": true
+    },
+    "district": 5,
+    "file": "France_Toulouse_2022_5_-_Saint-Michel_Saint-Agne_Empalot_Le_Busca_Ile_du_Ramier_Monplaisir.pb",
+    "pattern_groups": 93,
+    "projects": 10,
+    "rare_project_supporters": 37,
+    "rare_projects": [
+      148,
+      152
+    ],
+    "small_group_voters": 84,
+    "voters": 423
+  },
+  {
+    "allocation": {
+      "fits": [
+        {
+          "cost": 175000.0,
+          "estimated_approvals": 206.0,
+          "project_id": 34
+        },
+        {
+          "cost": 14000.0,
+          "estimated_approvals": 19.0,
+          "project_id": 35
+        },
+        {
+          "cost": 110000.0,
+          "estimated_approvals": 161.0,
+          "project_id": 38
+        },
+        {
+          "cost": 100000.0,
+          "estimated_approvals": 76.0,
+          "project_id": 40
+        }
+      ],
+      "remaining": 1000.0,
+      "rule": {
+        "budget": 400000.0,
+        "funding": "fund if cost <= remaining budget; skip otherwise",
+        "name": "greedy-approval",
+        "ranking": "estimated approvals descending; project_id ascending tie-break"
+      },
+      "selected": [
+        34,
+        35,
+        38,
+        40
+      ],
+      "spent": 399000.0,
+      "within_budget": true
+    },
+    "district": 6,
+    "file": "France_Toulouse_2022_6_-_Saint-Cyprien.pb",
+    "pattern_groups": 67,
+    "projects": 10,
+    "rare_project_supporters": 18,
+    "rare_projects": [
+      31,
+      37
+    ],
+    "small_group_voters": 47,
+    "voters": 436
+  },
+  {
+    "allocation": {
+      "fits": [
+        {
+          "cost": 25000.0,
+          "estimated_approvals": 25.0,
+          "project_id": 81
+        },
+        {
+          "cost": 150000.0,
+          "estimated_approvals": 26.0,
+          "project_id": 83
+        },
+        {
+          "cost": 7000.0,
+          "estimated_approvals": 61.0,
+          "project_id": 84
+        },
+        {
+          "cost": 150000.0,
+          "estimated_approvals": 59.0,
+          "project_id": 86
+        },
+        {
+          "cost": 60000.0,
+          "estimated_approvals": 52.0,
+          "project_id": 87
+        },
+        {
+          "cost": 5300.0,
+          "estimated_approvals": 9.0,
+          "project_id": 89
+        }
+      ],
+      "remaining": 2700.0,
+      "rule": {
+        "budget": 400000.0,
+        "funding": "fund if cost <= remaining budget; skip otherwise",
+        "name": "greedy-approval",
+        "ranking": "estimated approvals descending; project_id ascending tie-break"
+      },
+      "selected": [
+        81,
+        83,
+        84,
+        86,
+        87,
+        89
+      ],
+      "spent": 397300.0,
+      "within_budget": true
+    },
+    "district": 7,
+    "file": "France_Toulouse_2022_7_-_Sept_Deniers_Ginestous-Sesquieres_Lalande.pb",
+    "pattern_groups": 42,
+    "projects": 10,
+    "rare_project_supporters": 16,
+    "rare_projects": [
+      85,
+      88
+    ],
+    "small_group_voters": 39,
+    "voters": 154
+  },
+  {
+    "allocation": {
+      "fits": [
+        {
+          "cost": 20000.0,
+          "estimated_approvals": 243.0,
+          "project_id": 71
+        },
+        {
+          "cost": 60000.0,
+          "estimated_approvals": 115.0,
+          "project_id": 72
+        },
+        {
+          "cost": 10000.0,
+          "estimated_approvals": 29.0,
+          "project_id": 74
+        },
+        {
+          "cost": 100000.0,
+          "estimated_approvals": 58.0,
+          "project_id": 76
+        },
+        {
+          "cost": 200000.0,
+          "estimated_approvals": 145.0,
+          "project_id": 77
+        },
+        {
+          "cost": 3000.0,
+          "estimated_approvals": 9.0,
+          "project_id": 80
+        }
+      ],
+      "remaining": 7000.0,
+      "rule": {
+        "budget": 400000.0,
+        "funding": "fund if cost <= remaining budget; skip otherwise",
+        "name": "greedy-approval",
+        "ranking": "estimated approvals descending; project_id ascending tie-break"
+      },
+      "selected": [
+        71,
+        72,
+        74,
+        76,
+        77,
+        80
+      ],
+      "spent": 393000.0,
+      "within_budget": true
+    },
+    "district": 8,
+    "file": "France_Toulouse_2022_8_-_Minimes_Barriere_de_Paris_Ponts-Jumeaux_La_Vache_Raisins_Fondeyre.pb",
+    "pattern_groups": 64,
+    "projects": 10,
+    "rare_project_supporters": 31,
+    "rare_projects": [
+      78,
+      80
+    ],
+    "small_group_voters": 40,
+    "voters": 512
+  },
+  {
+    "allocation": {
+      "fits": [
+        {
+          "cost": 60000.0,
+          "estimated_approvals": 111.0,
+          "project_id": 91
+        },
+        {
+          "cost": 200000.0,
+          "estimated_approvals": 21.0,
+          "project_id": 92
+        },
+        {
+          "cost": 35000.0,
+          "estimated_approvals": 33.0,
+          "project_id": 93
+        },
+        {
+          "cost": 1200.0,
+          "estimated_approvals": 49.0,
+          "project_id": 94
+        },
+        {
+          "cost": 30000.0,
+          "estimated_approvals": 10.0,
+          "project_id": 95
+        },
+        {
+          "cost": 15000.0,
+          "estimated_approvals": 26.0,
+          "project_id": 98
+        },
+        {
+          "cost": 1500.0,
+          "estimated_approvals": 29.0,
+          "project_id": 99
+        },
+        {
+          "cost": 10000.0,
+          "estimated_approvals": 34.0,
+          "project_id": 201
+        }
+      ],
+      "remaining": 47300.0,
+      "rule": {
+        "budget": 400000.0,
+        "funding": "fund if cost <= remaining budget; skip otherwise",
+        "name": "greedy-approval",
+        "ranking": "estimated approvals descending; project_id ascending tie-break"
+      },
+      "selected": [
+        91,
+        92,
+        93,
+        94,
+        95,
+        98,
+        99,
+        201
+      ],
+      "spent": 352700.0,
+      "within_budget": true
+    },
+    "district": 9,
+    "file": "France_Toulouse_2022_9_-_Trois_Cocus_Borderouge_Croix-Daurade_Paleficat_Grand_Selve.pb",
+    "pattern_groups": 55,
+    "projects": 9,
+    "rare_project_supporters": 25,
+    "rare_projects": [
+      95,
+      97
+    ],
+    "small_group_voters": 49,
+    "voters": 185
+  },
+  {
+    "allocation": {
+      "fits": [
+        {
+          "cost": 200000.0,
+          "estimated_approvals": 134.0,
+          "project_id": 110
+        },
+        {
+          "cost": 6000.0,
+          "estimated_approvals": 42.0,
+          "project_id": 114
+        },
+        {
+          "cost": 130000.0,
+          "estimated_approvals": 205.0,
+          "project_id": 115
+        },
+        {
+          "cost": 4000.0,
+          "estimated_approvals": 38.0,
+          "project_id": 116
+        },
+        {
+          "cost": 60000.0,
+          "estimated_approvals": 125.0,
+          "project_id": 118
+        }
+      ],
+      "remaining": 0.0,
+      "rule": {
+        "budget": 400000.0,
+        "funding": "fund if cost <= remaining budget; skip otherwise",
+        "name": "greedy-approval",
+        "ranking": "estimated approvals descending; project_id ascending tie-break"
+      },
+      "selected": [
+        110,
+        114,
+        115,
+        116,
+        118
+      ],
+      "spent": 400000.0,
+      "within_budget": true
+    },
+    "district": 10,
+    "file": "France_Toulouse_2022_10_-_Jolimont_Soupetard_Roseraie_Gloire_Gramont_Amouroux.pb",
+    "pattern_groups": 79,
+    "projects": 10,
+    "rare_project_supporters": 42,
+    "rare_projects": [
+      112,
+      117
+    ],
+    "small_group_voters": 65,
+    "voters": 393
+  },
+  {
+    "allocation": {
+      "fits": [
+        {
+          "cost": 20000.0,
+          "estimated_approvals": 8.0,
+          "project_id": 120
+        },
+        {
+          "cost": 199500.0,
+          "estimated_approvals": 94.0,
+          "project_id": 125
+        },
+        {
+          "cost": 170000.0,
+          "estimated_approvals": 103.0,
+          "project_id": 126
+        },
+        {
+          "cost": 3000.0,
+          "estimated_approvals": 33.0,
+          "project_id": 127
+        },
+        {
+          "cost": 6000.0,
+          "estimated_approvals": 75.0,
+          "project_id": 203
+        }
+      ],
+      "remaining": 1500.0,
+      "rule": {
+        "budget": 400000.0,
+        "funding": "fund if cost <= remaining budget; skip otherwise",
+        "name": "greedy-approval",
+        "ranking": "estimated approvals descending; project_id ascending tie-break"
+      },
+      "selected": [
+        120,
+        125,
+        126,
+        127,
+        203
+      ],
+      "spent": 398500.0,
+      "within_budget": true
+    },
+    "district": 11,
+    "file": "France_Toulouse_2022_11_-_Bonhoure_Guilhemery_Chateau_de_lHers_Limayrac_Cote_Pavee.pb",
+    "pattern_groups": 54,
+    "projects": 10,
+    "rare_project_supporters": 11,
+    "rare_projects": [
+      122,
+      123
+    ],
+    "small_group_voters": 42,
+    "voters": 262
+  },
+  {
+    "allocation": {
+      "fits": [
+        {
+          "cost": 3000.0,
+          "estimated_approvals": 87.0,
+          "project_id": 128
+        },
+        {
+          "cost": 20000.0,
+          "estimated_approvals": 31.0,
+          "project_id": 129
+        },
+        {
+          "cost": 4500.0,
+          "estimated_approvals": 35.0,
+          "project_id": 131
+        },
+        {
+          "cost": 7500.0,
+          "estimated_approvals": 258.0,
+          "project_id": 132
+        },
+        {
+          "cost": 200000.0,
+          "estimated_approvals": 492.0,
+          "project_id": 136
+        },
+        {
+          "cost": 150000.0,
+          "estimated_approvals": 76.0,
+          "project_id": 137
+        }
+      ],
+      "remaining": 15000.0,
+      "rule": {
+        "budget": 400000.0,
+        "funding": "fund if cost <= remaining budget; skip otherwise",
+        "name": "greedy-approval",
+        "ranking": "estimated approvals descending; project_id ascending tie-break"
+      },
+      "selected": [
+        128,
+        129,
+        131,
+        132,
+        136,
+        137
+      ],
+      "spent": 385000.0,
+      "within_budget": true
+    },
+    "district": 12,
+    "file": "France_Toulouse_2022_12_-_Pont_des_Demoiselles_Ormeau_Montaudran_La_Terrasse_Malepere.pb",
+    "pattern_groups": 67,
+    "projects": 10,
+    "rare_project_supporters": 26,
+    "rare_projects": [
+      130,
+      133
+    ],
+    "small_group_voters": 35,
+    "voters": 659
+  },
+  {
+    "allocation": {
+      "fits": [
+        {
+          "cost": 95000.0,
+          "estimated_approvals": 101.0,
+          "project_id": 139
+        },
+        {
+          "cost": 1200.0,
+          "estimated_approvals": 91.0,
+          "project_id": 141
+        },
+        {
+          "cost": 200000.0,
+          "estimated_approvals": 93.0,
+          "project_id": 142
+        },
+        {
+          "cost": 50000.0,
+          "estimated_approvals": 50.0,
+          "project_id": 143
+        },
+        {
+          "cost": 50000.0,
+          "estimated_approvals": 116.0,
+          "project_id": 144
+        }
+      ],
+      "remaining": 3800.0,
+      "rule": {
+        "budget": 400000.0,
+        "funding": "fund if cost <= remaining budget; skip otherwise",
+        "name": "greedy-approval",
+        "ranking": "estimated approvals descending; project_id ascending tie-break"
+      },
+      "selected": [
+        139,
+        141,
+        142,
+        143,
+        144
+      ],
+      "spent": 396200.0,
+      "within_budget": true
+    },
+    "district": 13,
+    "file": "France_Toulouse_2022_13_-_Rangueil_Sauzelong_Jules-Julien_Pech-David_Pouvourville.pb",
+    "pattern_groups": 77,
+    "projects": 10,
+    "rare_project_supporters": 27,
+    "rare_projects": [
+      140,
+      147
+    ],
+    "small_group_voters": 62,
+    "voters": 304
+  },
+  {
+    "allocation": {
+      "fits": [
+        {
+          "cost": 200000.0,
+          "estimated_approvals": 44.0,
+          "project_id": 189
+        },
+        {
+          "cost": 60000.0,
+          "estimated_approvals": 67.0,
+          "project_id": 192
+        },
+        {
+          "cost": 80000.0,
+          "estimated_approvals": 81.0,
+          "project_id": 193
+        },
+        {
+          "cost": 1500.0,
+          "estimated_approvals": 6.0,
+          "project_id": 194
+        },
+        {
+          "cost": 5700.0,
+          "estimated_approvals": 85.0,
+          "project_id": 195
+        },
+        {
+          "cost": 40000.0,
+          "estimated_approvals": 36.0,
+          "project_id": 196
+        },
+        {
+          "cost": 10000.0,
+          "estimated_approvals": 13.0,
+          "project_id": 197
+        }
+      ],
+      "remaining": 2800.0,
+      "rule": {
+        "budget": 400000.0,
+        "funding": "fund if cost <= remaining budget; skip otherwise",
+        "name": "greedy-approval",
+        "ranking": "estimated approvals descending; project_id ascending tie-break"
+      },
+      "selected": [
+        189,
+        192,
+        193,
+        194,
+        195,
+        196,
+        197
+      ],
+      "spent": 397200.0,
+      "within_budget": true
+    },
+    "district": 14,
+    "file": "France_Toulouse_2022_14_-_Saint-Simon_Lafourguette_Oncopole-Campus_Sante_du_Futur.pb",
+    "pattern_groups": 58,
+    "projects": 10,
+    "rare_project_supporters": 12,
+    "rare_projects": [
+      190,
+      194
+    ],
+    "small_group_voters": 50,
+    "voters": 191
+  },
+  {
+    "allocation": {
+      "fits": [
+        {
+          "cost": 200000.0,
+          "estimated_approvals": 79.0,
+          "project_id": 41
+        },
+        {
+          "cost": 7000.0,
+          "estimated_approvals": 30.0,
+          "project_id": 42
+        },
+        {
+          "cost": 60000.0,
+          "estimated_approvals": 52.0,
+          "project_id": 43
+        },
+        {
+          "cost": 11200.0,
+          "estimated_approvals": 125.0,
+          "project_id": 44
+        },
+        {
+          "cost": 15000.0,
+          "estimated_approvals": 47.0,
+          "project_id": 47
+        },
+        {
+          "cost": 35000.0,
+          "estimated_approvals": 32.0,
+          "project_id": 48
+        },
+        {
+          "cost": 70000.0,
+          "estimated_approvals": 51.0,
+          "project_id": 49
+        }
+      ],
+      "remaining": 1800.0,
+      "rule": {
+        "budget": 400000.0,
+        "funding": "fund if cost <= remaining budget; skip otherwise",
+        "name": "greedy-approval",
+        "ranking": "estimated approvals descending; project_id ascending tie-break"
+      },
+      "selected": [
+        41,
+        42,
+        43,
+        44,
+        47,
+        48,
+        49
+      ],
+      "spent": 398200.0,
+      "within_budget": true
+    },
+    "district": 15,
+    "file": "France_Toulouse_2022_15_-_Croix_de_Pierre_Route_dEspagne.pb",
+    "pattern_groups": 60,
+    "projects": 10,
+    "rare_project_supporters": 6,
+    "rare_projects": [
+      46,
+      50
+    ],
+    "small_group_voters": 43,
+    "voters": 274
+  },
+  {
+    "allocation": {
+      "fits": [
+        {
+          "cost": 150000.0,
+          "estimated_approvals": 96.0,
+          "project_id": 52
+        },
+        {
+          "cost": 44000.0,
+          "estimated_approvals": 31.0,
+          "project_id": 54
+        },
+        {
+          "cost": 26000.0,
+          "estimated_approvals": 3.0,
+          "project_id": 55
+        },
+        {
+          "cost": 100000.0,
+          "estimated_approvals": 64.0,
+          "project_id": 56
+        },
+        {
+          "cost": 45000.0,
+          "estimated_approvals": 66.0,
+          "project_id": 58
+        },
+        {
+          "cost": 10000.0,
+          "estimated_approvals": 43.0,
+          "project_id": 60
+        }
+      ],
+      "remaining": 25000.0,
+      "rule": {
+        "budget": 400000.0,
+        "funding": "fund if cost <= remaining budget; skip otherwise",
+        "name": "greedy-approval",
+        "ranking": "estimated approvals descending; project_id ascending tie-break"
+      },
+      "selected": [
+        52,
+        54,
+        55,
+        56,
+        58,
+        60
+      ],
+      "spent": 375000.0,
+      "within_budget": true
+    },
+    "district": 16,
+    "file": "France_Toulouse_2022_16_-_Fontaine-Lestang_Arenes_Bagatelle_Papus_Tabar_Bordelongue_Mermoz_La_Faourette.pb",
+    "pattern_groups": 49,
+    "projects": 10,
+    "rare_project_supporters": 10,
+    "rare_projects": [
+      55,
+      59
+    ],
+    "small_group_voters": 42,
+    "voters": 234
+  },
+  {
+    "allocation": {
+      "fits": [
+        {
+          "cost": 200000.0,
+          "estimated_approvals": 33.0,
+          "project_id": 182
+        },
+        {
+          "cost": 200000.0,
+          "estimated_approvals": 21.0,
+          "project_id": 183
+        }
+      ],
+      "remaining": 0.0,
+      "rule": {
+        "budget": 400000.0,
+        "funding": "fund if cost <= remaining budget; skip otherwise",
+        "name": "greedy-approval",
+        "ranking": "estimated approvals descending; project_id ascending tie-break"
+      },
+      "selected": [
+        182,
+        183
+      ],
+      "spent": 400000.0,
+      "within_budget": true
+    },
+    "district": 17,
+    "file": "France_Toulouse_2022_17_-_Mirail-Universite_Reynerie_Bellefontaine.pb",
+    "pattern_groups": 18,
+    "projects": 10,
+    "rare_project_supporters": 4,
+    "rare_projects": [
+      178,
+      181
+    ],
+    "small_group_voters": 15,
+    "voters": 93
+  },
+  {
+    "allocation": {
+      "fits": [
+        {
+          "cost": 5700.0,
+          "estimated_approvals": 67.0,
+          "project_id": 169
+        },
+        {
+          "cost": 15000.0,
+          "estimated_approvals": 8.0,
+          "project_id": 171
+        },
+        {
+          "cost": 100000.0,
+          "estimated_approvals": 88.0,
+          "project_id": 172
+        },
+        {
+          "cost": 45000.0,
+          "estimated_approvals": 107.0,
+          "project_id": 174
+        },
+        {
+          "cost": 12000.0,
+          "estimated_approvals": 14.0,
+          "project_id": 175
+        },
+        {
+          "cost": 200000.0,
+          "estimated_approvals": 189.0,
+          "project_id": 177
+        }
+      ],
+      "remaining": 22300.0,
+      "rule": {
+        "budget": 400000.0,
+        "funding": "fund if cost <= remaining budget; skip otherwise",
+        "name": "greedy-approval",
+        "ranking": "estimated approvals descending; project_id ascending tie-break"
+      },
+      "selected": [
+        169,
+        171,
+        172,
+        174,
+        175,
+        177
+      ],
+      "spent": 377700.0,
+      "within_budget": true
+    },
+    "district": 18,
+    "file": "France_Toulouse_2022_18_-_Lardenne_Pradettes_Basso-Cambo.pb",
+    "pattern_groups": 42,
+    "projects": 10,
+    "rare_project_supporters": 5,
+    "rare_projects": [
+      168,
+      176
+    ],
+    "small_group_voters": 35,
+    "voters": 357
+  },
+  {
+    "allocation": {
+      "fits": [
+        {
+          "cost": 100000.0,
+          "estimated_approvals": 50.0,
+          "project_id": 64
+        },
+        {
+          "cost": 150000.0,
+          "estimated_approvals": 48.0,
+          "project_id": 67
+        },
+        {
+          "cost": 25000.0,
+          "estimated_approvals": 75.0,
+          "project_id": 68
+        },
+        {
+          "cost": 115000.0,
+          "estimated_approvals": 130.0,
+          "project_id": 69
+        }
+      ],
+      "remaining": 10000.0,
+      "rule": {
+        "budget": 400000.0,
+        "funding": "fund if cost <= remaining budget; skip otherwise",
+        "name": "greedy-approval",
+        "ranking": "estimated approvals descending; project_id ascending tie-break"
+      },
+      "selected": [
+        64,
+        67,
+        68,
+        69
+      ],
+      "spent": 390000.0,
+      "within_budget": true
+    },
+    "district": 19,
+    "file": "France_Toulouse_2022_19_-_Casselardit_Fontaine-Bayonne_Cartoucherie.pb",
+    "pattern_groups": 69,
+    "projects": 10,
+    "rare_project_supporters": 37,
+    "rare_projects": [
+      61,
+      70
+    ],
+    "small_group_voters": 58,
+    "voters": 292
+  },
+  {
+    "allocation": {
+      "fits": [
+        {
+          "cost": 180000.0,
+          "estimated_approvals": 90.0,
+          "project_id": 162
+        },
+        {
+          "cost": 200000.0,
+          "estimated_approvals": 164.0,
+          "project_id": 163
+        },
+        {
+          "cost": 20000.0,
+          "estimated_approvals": 17.0,
+          "project_id": 164
+        }
+      ],
+      "remaining": 0.0,
+      "rule": {
+        "budget": 400000.0,
+        "funding": "fund if cost <= remaining budget; skip otherwise",
+        "name": "greedy-approval",
+        "ranking": "estimated approvals descending; project_id ascending tie-break"
+      },
+      "selected": [
+        162,
+        163,
+        164
+      ],
+      "spent": 400000.0,
+      "within_budget": true
+    },
+    "district": 20,
+    "file": "France_Toulouse_2022_20_-_Arenes_Romaines_Ancely_Saint-Martin_du_Touch_Purpan.pb",
+    "pattern_groups": 52,
+    "projects": 10,
+    "rare_project_supporters": 21,
+    "rare_projects": [
+      158,
+      160
+    ],
+    "small_group_voters": 47,
+    "voters": 286
+  }
+]

@@ -1,0 +1,45 @@
+{
+  "code_files": {
+    "__init__.py": "7e4366e4b0de532231276ab5d917177fe8ac3457174e458510937b9bae9b89a8",
+    "allocation.py": "34f7a301297c3834d43040699dfc011d255f620aa99bbeca9cad57221b7014b8",
+    "evaluator.py": "fe4c2645b228e27ee527ced8310a88fda9c8089226efc853b395c39cfa581a31",
+    "masking.py": "2c7e46c9af47fabf9beffb76d08932a23d5a7b69491bff3f089a846fb0df3f2b",
+    "model.py": "003eb19bd924b7b400d3550a797531367a153a62cc95aabd1ea12d4c8314c65e",
+    "pb_format.py": "f91b68e389d488fcd9f561d7f019e5d38ec698013ba68c0e5efe2da881d4309f",
+    "policy.py": "cb9dcdad3d611dafc2699e783ed1d2f601381a98d2bf7923e33f731974e276ac",
+    "study.py": "46f36a8cfb5956513651be08b7a8cd78fc56ca88d08954c822e4cb28d00034b0"
+  },
+  "created_by": "pb_study.study",
+  "data_source_manifest_sha256": "5ff1024c4152863be268046a6c2f4dd5c06af8279882b952c82d424a4dde68be",
+  "evidence_files": {
+    "allocation-checks.json": {
+      "bytes": 28268,
+      "sha256": "d0213af85d5606cd724cce152dc413ffb7350462a07549a64af186b2f9849d31"
+    },
+    "analysis.json": {
+      "bytes": 237771,
+      "sha256": "8ff94e8145aa9cba70605a6a0b91a463214cce7589919112f7fafd489d1fb03d"
+    },
+    "district-summary.csv": {
+      "bytes": 60136,
+      "sha256": "7a682e61612f5f8db8855f115a2e80e1bfbbf9a8a1be0b0a1b23001a77998d23"
+    },
+    "protocol.json": {
+      "bytes": 10473,
+      "sha256": "c2bd0130184d2b6e27cf6ae75d4ab5153b309a9e7039f2bc056b1569abb30d01"
+    },
+    "report.md": {
+      "bytes": 3232,
+      "sha256": "4f4c5b5957bd2f0cb27e6674b5b6878c169698e77cecaa9353933bbaf5531d53"
+    },
+    "sample-traces.json": {
+      "bytes": 70857,
+      "sha256": "278f4a538265c4394d47b353bf3a738906f38ec2bf38ea155cd50f89054f97fb"
+    },
+    "world-results.json": {
+      "bytes": 777167,
+      "sha256": "b2c7522c8ec35eea006c40cf51142ac1b201c92318072faa0f8a9adfc4f28657"
+    }
+  },
+  "schema": "pb-elicitation-manifest/v1"
+}

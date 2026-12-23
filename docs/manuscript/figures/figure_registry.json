@@ -1,0 +1,41 @@
+{
+  "schema_version": "template-infrastructure-figure-registry-v1",
+  "figures": [
+    {
+      "filename": "design.png",
+      "caption": "Design at a glance: 20 Toulouse 2022 Pabulib district ballot sets (7,014 ballots, 199 projects); fixed greedy-approval rule; synthetic ballot dropout at 50%, 70% and 85%; 100- or 200-query budgets; uniform versus uncertainty-directed cell queries; and a sealed evaluator with evaluator-only small and rare preference groups.",
+      "label": "fig:design",
+      "metadata": {
+        "alt_text": "Design at a glance: 20 Toulouse 2022 Pabulib district ballot sets (7,014 ballots, 199 projects); fixed greedy-approval rule; synthetic ballot dropout at 50%, 70% and 85%; 100- or 200-query budgets; uniform versus uncertainty-directed cell queries; and a sealed evaluator with evaluator-only small and rare preference groups."
+      },
+      "generated_by": "scripts/illustrate.py"
+    },
+    {
+      "filename": "results.png",
+      "caption": "Primary setting (70% dropout, 200 queries): uniform versus uncertainty-directed exact allocation match, Jaccard overlap and query yes rate across 20 districts with 95% t intervals on paired district differences.",
+      "label": "fig:results",
+      "metadata": {
+        "alt_text": "Primary setting (70% dropout, 200 queries): uniform versus uncertainty-directed exact allocation match, Jaccard overlap and query yes rate across 20 districts with 95% t intervals on paired district differences."
+      },
+      "generated_by": "scripts/illustrate.py"
+    },
+    {
+      "filename": "sensitivity.png",
+      "caption": "Exact allocation match under uniform and uncertainty-directed querying across four dropout and query-budget settings (50%, 70% and 85% dropout at 200 queries; 70% dropout at 100 queries).",
+      "label": "fig:sensitivity",
+      "metadata": {
+        "alt_text": "Exact allocation match under uniform and uncertainty-directed querying across four dropout and query-budget settings (50%, 70% and 85% dropout at 200 queries; 70% dropout at 100 queries)."
+      },
+      "generated_by": "scripts/illustrate.py"
+    },
+    {
+      "filename": "checks.png",
+      "caption": "Allocation-rule and sealing gates: all 20 complete-ballot greedy allocations are budget-checkable, hidden-ballot policy choices are invariant to replacing unqueried ballots, and public traces contain no unqueried hidden approvals.",
+      "label": "fig:checks",
+      "metadata": {
+        "alt_text": "Allocation-rule and sealing gates: all 20 complete-ballot greedy allocations are budget-checkable, hidden-ballot policy choices are invariant to replacing unqueried ballots, and public traces contain no unqueried hidden approvals."
+      },
+      "generated_by": "scripts/illustrate.py"
+    }
+  ]
+}
