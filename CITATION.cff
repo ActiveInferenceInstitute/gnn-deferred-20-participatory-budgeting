@@ -26,6 +26,9 @@ identifiers:
   - type: doi
     value: 10.5281/zenodo.25581001
     description: "Concept DOI for the preprint series"
+  - type: url
+    value: https://www.alphaxiv.org/abs/2612.participatory-budgeting-voter-priorities
+    description: alphaXiv AI Track discussion page
 preferred-citation:
   type: unpublished
   title: "Participatory budgeting: whose priorities remain uncertain after the vote?"
